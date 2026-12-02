@@ -3,12 +3,12 @@
 **Repo link:** https://github.com/jbalderas-pgit/csc240-final-project
 
 ## Scenario
-**Scenario number and name:** TODO
+**Scenario number and name:** 3. Ticket Sales Under Load: Never oversell seats during a rush
 
 ## Three candidate languages
-1. TODO
-2. TODO
-3. TODO
+1. Go
+2. C# (.NET)
+3. Kotlin
 
 ## My choice (Thu Dec 3)
 **Chosen language:** TODO
