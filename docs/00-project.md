@@ -1,6 +1,6 @@
 # My project
 
-**Repo link:** TODO
+**Repo link:** https://github.com/jbalderas-pgit/csc240-final-project
 
 ## Scenario
 **Scenario number and name:** TODO
