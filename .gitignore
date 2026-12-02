@@ -1,0 +1,36 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Claude Code personal files (never commit)
+.claude/settings.local.json
+.claude/.session-*
+
+# Build output and dependencies from common languages (do not commit these)
+node_modules/
+target/
+build/
+dist/
+out/
+bin/
+obj/
+_build/
+deps/
+.stack-work/
+dist-newstyle/
+zig-cache/
+.zig-cache/
+nimcache/
+__pycache__/
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.hi
+*.beam
+*.cmi
+*.cmo
+*.cmx
