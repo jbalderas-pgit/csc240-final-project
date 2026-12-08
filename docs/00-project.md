@@ -11,7 +11,7 @@
 3. Kotlin
 
 ## My choice (Thu Dec 3)
-**Chosen language:** TODO
+**Chosen language:** Kotlin
 **How to run a program in it** (command, once you have it working): TODO
 
 ## Do I plan to use AI?
