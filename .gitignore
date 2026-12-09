@@ -34,3 +34,7 @@ __pycache__/
 *.cmi
 *.cmo
 *.cmx
+
+# Kotlin build output
+*.jar
+.kotlin/
