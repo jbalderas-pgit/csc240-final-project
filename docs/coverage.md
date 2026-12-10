@@ -13,7 +13,7 @@ Every row needs at least one experiment. Plan at least two experiments.
 | 6 | Request has a customer ID and a valid quantity (1–4) | Exp 1, Exp 4 | Quantities 1–4 accepted; out-of-range returns `InvalidQuantity` (including at 0 remaining) |
 | 7 | Succeeds only if the full quantity is available, then deducts | Exp 1, Exp 3, Exp 4 | Remaining decreases by the exact quantity on `Confirmed` |
 | 8 | `NotEnoughSeats` vs. `SoldOut` (0 remaining) | Exp 1, Exp 4 | Row C and the sellout rows in Exp 1; separate counters tracked in Exp 4 |
-| 9 | Simultaneous rush; winners vary, totals do not | Exp 2, Exp 3, Exp 4 | `CountDownLatch` start and thread IDs; totals are pass/fail. Winner variation is only observed, not asserted: count of distinct winner sets across 100 runs is logged |
+| 9 | Simultaneous rush; winners vary, totals do not | Exp 2, Exp 3, Exp 4 | Coroutines on `Dispatchers.Default` (`async`/`awaitAll()`) with a `CountDownLatch` or `CompletableDeferred` starting gate, plus thread IDs; totals are pass/fail. Winner variation is only observed, not asserted: count of distinct winner sets across 100 runs is logged |
 | 10 | Post-rush invariants (sold + remaining == capacity, remaining >= 0, exact quantity) | Exp 2 (breaks), Exp 3, Exp 4 | Asserted after every run. `Confirmed` records `seatsGranted`, so each confirmed request checks `seatsGranted == quantity`, and the sum of `seatsGranted` + remaining == capacity |
 | 11 | Each rush's duration recorded (no pass/fail limit) | Exp 3, Exp 4 | Per-run and summary timings logged, with no threshold assertion |
 | 12 | In-order A–G table against capacity 10 | Exp 1 | Exact row-by-row match against the scenario table |
