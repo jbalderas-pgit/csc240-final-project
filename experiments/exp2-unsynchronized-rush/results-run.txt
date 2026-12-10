@@ -1,0 +1,63 @@
+# Exp 2 full run, 2026-12-10 09:23, kotlinc 2.5.0, kotlinx-coroutines-core-jvm 1.11.0, Apple M1
+Case 1: runBlocking only, capacity 100, 1,000 x 1 seat, no lock
+  PASS  outcomes: expected 1000, actual 1000
+  PASS  confirmed: expected 100, actual 100
+  PASS  SoldOut: expected 900, actual 900
+  PASS  NotEnoughSeats: expected 0, actual 0
+  PASS  InvalidQuantity: expected 0, actual 0
+  PASS  remaining: expected 0, actual 0
+  PASS  sold + remaining: expected 100, actual 100
+  PASS  distinct thread IDs: expected 1, actual 1
+
+Case 2: Dispatchers.Default, capacity 100, 1,000 x 1 seat, no lock, 20 runs
+  availableProcessors = 8
+  run  1: confirmed=100 SoldOut=900 NotEnough=0 remaining=0 sold+remaining=100 threads=8 clean
+  run  2: confirmed=103 SoldOut=897 NotEnough=0 remaining=0 sold+remaining=103 threads=8 <-- RACE
+  run  3: confirmed=107 SoldOut=893 NotEnough=0 remaining=0 sold+remaining=107 threads=7 <-- RACE
+  run  4: confirmed=114 SoldOut=886 NotEnough=0 remaining=0 sold+remaining=114 threads=5 <-- RACE
+  run  5: confirmed=112 SoldOut=888 NotEnough=0 remaining=0 sold+remaining=112 threads=6 <-- RACE
+  run  6: confirmed=107 SoldOut=893 NotEnough=0 remaining=0 sold+remaining=107 threads=6 <-- RACE
+  run  7: confirmed=110 SoldOut=890 NotEnough=0 remaining=0 sold+remaining=110 threads=5 <-- RACE
+  run  8: confirmed=109 SoldOut=891 NotEnough=0 remaining=0 sold+remaining=109 threads=5 <-- RACE
+  run  9: confirmed=107 SoldOut=893 NotEnough=0 remaining=0 sold+remaining=107 threads=7 <-- RACE
+  run 10: confirmed=112 SoldOut=888 NotEnough=0 remaining=0 sold+remaining=112 threads=8 <-- RACE
+  run 11: confirmed=103 SoldOut=897 NotEnough=0 remaining=0 sold+remaining=103 threads=7 <-- RACE
+  run 12: confirmed=105 SoldOut=895 NotEnough=0 remaining=0 sold+remaining=105 threads=6 <-- RACE
+  run 13: confirmed=117 SoldOut=883 NotEnough=0 remaining=0 sold+remaining=117 threads=8 <-- RACE
+  run 14: confirmed=109 SoldOut=891 NotEnough=0 remaining=0 sold+remaining=109 threads=8 <-- RACE
+  run 15: confirmed=115 SoldOut=885 NotEnough=0 remaining=0 sold+remaining=115 threads=8 <-- RACE
+  run 16: confirmed=109 SoldOut=891 NotEnough=0 remaining=0 sold+remaining=109 threads=5 <-- RACE
+  run 17: confirmed=123 SoldOut=877 NotEnough=0 remaining=0 sold+remaining=123 threads=5 <-- RACE
+  run 18: confirmed=126 SoldOut=874 NotEnough=0 remaining=0 sold+remaining=126 threads=6 <-- RACE
+  run 19: confirmed=112 SoldOut=888 NotEnough=0 remaining=0 sold+remaining=112 threads=5 <-- RACE
+  run 20: confirmed=121 SoldOut=879 NotEnough=0 remaining=0 sold+remaining=121 threads=8 <-- RACE
+  broken runs: 19 of 20; threads per run: min 5, max 8
+  PASS  race observed in at least 1 of 20 runs: expected true, actual true
+  PASS  more than 1 thread in every run: expected true, actual true
+
+Case 3: Dispatchers.Default, capacity 100, 500 valid (qty 1) + 500 invalid (qty 0 or 5), no lock, 20 runs
+  run  1: Invalid=500 outcomes=1000 | observed: confirmed=103 SoldOut=397 NotEnough=0 remaining=0 sold+remaining=103 threads=8
+  run  2: Invalid=500 outcomes=1000 | observed: confirmed=102 SoldOut=398 NotEnough=0 remaining=0 sold+remaining=102 threads=8
+  run  3: Invalid=500 outcomes=1000 | observed: confirmed=110 SoldOut=390 NotEnough=0 remaining=0 sold+remaining=110 threads=5
+  run  4: Invalid=500 outcomes=1000 | observed: confirmed=101 SoldOut=399 NotEnough=0 remaining=0 sold+remaining=101 threads=5
+  run  5: Invalid=500 outcomes=1000 | observed: confirmed=113 SoldOut=387 NotEnough=0 remaining=0 sold+remaining=113 threads=7
+  run  6: Invalid=500 outcomes=1000 | observed: confirmed=119 SoldOut=381 NotEnough=0 remaining=0 sold+remaining=119 threads=6
+  run  7: Invalid=500 outcomes=1000 | observed: confirmed=102 SoldOut=398 NotEnough=0 remaining=0 sold+remaining=102 threads=5
+  run  8: Invalid=500 outcomes=1000 | observed: confirmed=100 SoldOut=400 NotEnough=0 remaining=0 sold+remaining=100 threads=4
+  run  9: Invalid=500 outcomes=1000 | observed: confirmed=102 SoldOut=398 NotEnough=0 remaining=0 sold+remaining=102 threads=5
+  run 10: Invalid=500 outcomes=1000 | observed: confirmed=111 SoldOut=389 NotEnough=0 remaining=0 sold+remaining=111 threads=8
+  run 11: Invalid=500 outcomes=1000 | observed: confirmed=104 SoldOut=396 NotEnough=0 remaining=0 sold+remaining=104 threads=8
+  run 12: Invalid=500 outcomes=1000 | observed: confirmed=114 SoldOut=386 NotEnough=0 remaining=0 sold+remaining=114 threads=8
+  run 13: Invalid=500 outcomes=1000 | observed: confirmed=104 SoldOut=396 NotEnough=0 remaining=0 sold+remaining=104 threads=6
+  run 14: Invalid=500 outcomes=1000 | observed: confirmed=107 SoldOut=393 NotEnough=0 remaining=0 sold+remaining=107 threads=5
+  run 15: Invalid=500 outcomes=1000 | observed: confirmed=101 SoldOut=399 NotEnough=0 remaining=0 sold+remaining=101 threads=5
+  run 16: Invalid=500 outcomes=1000 | observed: confirmed=104 SoldOut=396 NotEnough=0 remaining=0 sold+remaining=104 threads=8
+  run 17: Invalid=500 outcomes=1000 | observed: confirmed=106 SoldOut=394 NotEnough=0 remaining=0 sold+remaining=106 threads=8
+  run 18: Invalid=500 outcomes=1000 | observed: confirmed=107 SoldOut=393 NotEnough=0 remaining=0 sold+remaining=107 threads=8
+  run 19: Invalid=500 outcomes=1000 | observed: confirmed=104 SoldOut=396 NotEnough=0 remaining=0 sold+remaining=104 threads=8
+  run 20: Invalid=500 outcomes=1000 | observed: confirmed=108 SoldOut=392 NotEnough=0 remaining=0 sold+remaining=108 threads=6
+  PASS  InvalidQuantity == 500 in every run: expected 20, actual 20
+  PASS  outcomes == 1000 in every run: expected 20, actual 20
+
+SUMMARY: all checks passed
+exit code: 0
