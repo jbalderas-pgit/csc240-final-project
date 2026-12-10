@@ -67,7 +67,7 @@ Mutation & compiler checks (run on scratchpad copy):
 Note for Exp 3: `private set` prevents external writes to `remaining`, but does not synchronize reads—verify in Exp 3 that `show.remaining` is only read after all coroutines complete (or under the same lock).
 
 ## DEBRIEF
-1. What actually happened?
-2. What did you learn?
-3. What would you tell another developer so they do not have to rediscover this?
-4. What should you try next?
+1. **What actually happened?** All 20/20 sequential baseline checks passed (exit code 0) across Normal (A–G, capacity 10), Boundary/near-miss (8 checks), and Invalid (2 invalid capacities throwing `IllegalArgumentException` and 3 invalid quantities returning `InvalidQuantity`). In a scratchpad copy, swapping `SoldOut` and `NotEnoughSeats` broke exactly 2 checks (E and B8, exit 1), and deleting the `is SoldOut` branch from `describe()` failed compilation (`kotlinc` exit 1).
+2. **What did you learn?** Encoding outcomes as a `sealed` hierarchy turns missing business states into compile-time errors rather than runtime surprises, and check ordering (`InvalidQuantity` -> `SoldOut` -> `NotEnoughSeats`) must be verified with targeted boundary cases (E, B8) so 0 remaining seats never reports `NotEnoughSeats`.
+3. **What would you tell another developer so they do not have to rediscover this?** Model domain outcomes as a `sealed` interface/class without an `else` branch in `when`, and test exact boundary transitions (`remaining == 0` vs. `0 < remaining < quantity`) before adding any concurrency.
+4. **What should you try next?** Run the remaining Exp 1 mutation check—moving `quantity !in 1..4` after the `SoldOut` and `NotEnoughSeats` checks—to confirm the baseline suite catches misordered input validation too, then move to concurrent rushes in Exp 2.

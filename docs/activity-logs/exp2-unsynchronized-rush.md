@@ -42,10 +42,12 @@ java -cp app.jar:lib/kotlinx-coroutines-core-jvm.jar MainKt
   - Sources: `kotlinlang.org/docs/shared-mutable-state-and-concurrency.html` (non-atomic read-modify-write lost updates on `Dispatchers.Default`) and `kotlinlang.org/docs/coroutine-context-and-dispatchers.html` (`runBlocking` single-threaded event loop vs. `Dispatchers.Default` core-sized pool).
 
 ## DEBRIEF
-1. What actually happened?
-2. What did you learn?
-3. What would you tell another developer so they do not have to rediscover this?
-4. What should you try next?
+1. **What actually happened?** Case 1 (`runBlocking` alone, no lock) passed all 8/8 checks (100 confirmed, 900 `SoldOut`, 0 remaining) on 1 thread. Switching to `Dispatchers.Default` with a `CompletableDeferred` starting gate exposed real data races: invariants broke in 19/20 runs in Case 2 (100–126 confirmed in the recorded run across 5–8 threads) and 19/20 recorded runs in Case 3 (17/20 first run), while stateless `InvalidQuantity == 500` held 20/20. Across all 80 race runs, `remaining` ended at 0 every single time.
+2. **What did you learn?** Bare `runBlocking` executes non-suspending code on a single event-loop thread, leaving the race bug in place without ever exercising it (note: as hypothetical reasoning, adding a `delay()` between check and deduction would allow interleaving even on one thread). Under real parallelism, lost updates on `remaining -= quantity` dominate over negative seat counts—so `remaining >= 0` misses the bug while `sold + remaining == capacity` catches it.
+3. **What would you tell another developer so they do not have to rediscover this?** Never validate thread-safety with bare `runBlocking`, and never rely on `remaining >= 0` alone as a concurrency assertion—always assert conservation (`sold + remaining == capacity`) across repeated multi-threaded runs (`Dispatchers.Default`) and record thread IDs to confirm parallel scheduling.
+4. **What should you try next?** Protect the check-then-act block in `Show.purchase` with `synchronized(lock)` (Exp 3), verify at compile time that `kotlinc` blocks `delay()` inside critical sections, and run 300 synchronized rushes.
+
+### Earlier notes (from the build)
 
 - Strongest finding (lost updates vs. `remaining >= 0`): Across all 80 inspected race runs, `remaining` never went negative, yet runs still oversold by up to 34 seats. Two threads reading the same `remaining` value and both writing back `value - 1` drops the counter by 1 while confirming 2 purchases. A client checking only `remaining >= 0` would have missed the bug completely; summing `seatsGranted` from returned outcomes (`sold + remaining == capacity`) is what caught it.
 - Why one clean run proves nothing: Run 19 of Case 2 passed with exact totals (`100` confirmed, `0` remaining) despite having zero synchronization.
