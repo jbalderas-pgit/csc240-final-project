@@ -15,4 +15,4 @@
 **How to run a program in it** (command, once you have it working): from the program's folder, compile with `kotlinc hello.kt -include-runtime -d hello.jar`, then run with `java -jar hello.jar` (Kotlin 2.5.0 via `brew install kotlin`; see `experiments/hello/README.md`)
 
 ## Do I plan to use AI?
-TODO (yes / no). If yes, I will fill in `docs/ai-log.md`, and I plan to implement the whole scenario.
+Yes. I will fill in `docs/ai-log.md`, and I plan to implement the whole scenario.
