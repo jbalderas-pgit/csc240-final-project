@@ -1,0 +1,531 @@
+=== Normal ===
+capacity 100, 100 runs, Dispatchers.Default + synchronized, requests from Random(runIndex)
+run   1 seed   1: PASS  requests=500 confirmed=37 SoldOut=463 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=8  3.897 ms
+run   2 seed   2: PASS  requests=500 confirmed=42 SoldOut=454 NotEnough=4 Invalid=0 remaining=0 sold=100  threads=8  2.097 ms
+run   3 seed   3: PASS  requests=500 confirmed=37 SoldOut=460 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=8  1.489 ms
+run   4 seed   4: PASS  requests=500 confirmed=44 SoldOut=456 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=8  1.164 ms
+run   5 seed   5: PASS  requests=500 confirmed=38 SoldOut=460 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=8  1.585 ms
+run   6 seed   6: PASS  requests=500 confirmed=44 SoldOut=456 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=8  1.783 ms
+run   7 seed   7: PASS  requests=500 confirmed=40 SoldOut=460 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  1.543 ms
+run   8 seed   8: PASS  requests=500 confirmed=40 SoldOut=457 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=8  1.337 ms
+run   9 seed   9: PASS  requests=500 confirmed=41 SoldOut=450 NotEnough=9 Invalid=0 remaining=0 sold=100  threads=4  1.152 ms
+run  10 seed  10: PASS  requests=500 confirmed=40 SoldOut=459 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=6  1.142 ms
+run  11 seed  11: PASS  requests=500 confirmed=48 SoldOut=443 NotEnough=9 Invalid=0 remaining=0 sold=100  threads=4  1.166 ms
+run  12 seed  12: PASS  requests=500 confirmed=36 SoldOut=453 NotEnough=11 Invalid=0 remaining=0 sold=100  threads=8  1.042 ms
+run  13 seed  13: PASS  requests=500 confirmed=45 SoldOut=448 NotEnough=7 Invalid=0 remaining=0 sold=100  threads=8  1.171 ms
+run  14 seed  14: PASS  requests=500 confirmed=45 SoldOut=452 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=8  1.065 ms
+run  15 seed  15: PASS  requests=500 confirmed=37 SoldOut=463 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=8  1.098 ms
+run  16 seed  16: PASS  requests=500 confirmed=46 SoldOut=452 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=8  1.086 ms
+run  17 seed  17: PASS  requests=500 confirmed=39 SoldOut=451 NotEnough=10 Invalid=0 remaining=0 sold=100  threads=8  1.009 ms
+run  18 seed  18: PASS  requests=500 confirmed=44 SoldOut=454 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=5  1.009 ms
+run  19 seed  19: PASS  requests=500 confirmed=41 SoldOut=459 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  1.020 ms
+run  20 seed  20: PASS  requests=500 confirmed=46 SoldOut=452 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=4  1.105 ms
+run  21 seed  21: PASS  requests=500 confirmed=41 SoldOut=459 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=7  0.898 ms
+run  22 seed  22: PASS  requests=500 confirmed=43 SoldOut=455 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=7  0.959 ms
+run  23 seed  23: PASS  requests=500 confirmed=42 SoldOut=449 NotEnough=9 Invalid=0 remaining=0 sold=100  threads=8  0.978 ms
+run  24 seed  24: PASS  requests=500 confirmed=38 SoldOut=460 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=5  0.992 ms
+run  25 seed  25: PASS  requests=500 confirmed=47 SoldOut=452 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=8  0.858 ms
+run  26 seed  26: PASS  requests=500 confirmed=42 SoldOut=458 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=8  0.698 ms
+run  27 seed  27: PASS  requests=500 confirmed=43 SoldOut=457 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.912 ms
+run  28 seed  28: PASS  requests=500 confirmed=39 SoldOut=457 NotEnough=4 Invalid=0 remaining=0 sold=100  threads=6  0.801 ms
+run  29 seed  29: PASS  requests=500 confirmed=42 SoldOut=458 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.765 ms
+run  30 seed  30: PASS  requests=500 confirmed=42 SoldOut=455 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=8  0.836 ms
+run  31 seed  31: PASS  requests=500 confirmed=41 SoldOut=459 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.854 ms
+run  32 seed  32: PASS  requests=500 confirmed=44 SoldOut=448 NotEnough=8 Invalid=0 remaining=0 sold=100  threads=8  0.933 ms
+run  33 seed  33: PASS  requests=500 confirmed=39 SoldOut=458 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=8  0.847 ms
+run  34 seed  34: PASS  requests=500 confirmed=40 SoldOut=460 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.820 ms
+run  35 seed  35: PASS  requests=500 confirmed=44 SoldOut=451 NotEnough=5 Invalid=0 remaining=0 sold=100  threads=8  0.738 ms
+run  36 seed  36: PASS  requests=500 confirmed=36 SoldOut=464 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=8  0.790 ms
+run  37 seed  37: PASS  requests=500 confirmed=43 SoldOut=455 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=8  1.028 ms
+run  38 seed  38: PASS  requests=500 confirmed=40 SoldOut=454 NotEnough=6 Invalid=0 remaining=0 sold=100  threads=8  1.284 ms
+run  39 seed  39: PASS  requests=500 confirmed=41 SoldOut=459 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=1  1.206 ms
+run  40 seed  40: PASS  requests=500 confirmed=44 SoldOut=456 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=2  0.520 ms
+run  41 seed  41: PASS  requests=500 confirmed=39 SoldOut=460 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=8  1.176 ms
+run  42 seed  42: PASS  requests=500 confirmed=44 SoldOut=447 NotEnough=9 Invalid=0 remaining=0 sold=100  threads=4  0.924 ms
+run  43 seed  43: PASS  requests=500 confirmed=43 SoldOut=454 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=3  1.304 ms
+run  44 seed  44: PASS  requests=500 confirmed=41 SoldOut=457 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=4  0.820 ms
+run  45 seed  45: PASS  requests=500 confirmed=44 SoldOut=453 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=5  0.816 ms
+run  46 seed  46: PASS  requests=500 confirmed=40 SoldOut=459 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=5  0.669 ms
+run  47 seed  47: PASS  requests=500 confirmed=44 SoldOut=456 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=3  0.819 ms
+run  48 seed  48: PASS  requests=500 confirmed=39 SoldOut=459 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=4  0.731 ms
+run  49 seed  49: PASS  requests=500 confirmed=45 SoldOut=455 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=8  0.961 ms
+run  50 seed  50: PASS  requests=500 confirmed=44 SoldOut=451 NotEnough=5 Invalid=0 remaining=0 sold=100  threads=6  0.581 ms
+run  51 seed  51: PASS  requests=500 confirmed=42 SoldOut=453 NotEnough=5 Invalid=0 remaining=0 sold=100  threads=4  0.740 ms
+run  52 seed  52: PASS  requests=500 confirmed=39 SoldOut=461 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=6  0.626 ms
+run  53 seed  53: PASS  requests=500 confirmed=42 SoldOut=458 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.621 ms
+run  54 seed  54: PASS  requests=500 confirmed=39 SoldOut=457 NotEnough=4 Invalid=0 remaining=0 sold=100  threads=5  0.669 ms
+run  55 seed  55: PASS  requests=500 confirmed=39 SoldOut=449 NotEnough=12 Invalid=0 remaining=0 sold=100  threads=6  0.605 ms
+run  56 seed  56: PASS  requests=500 confirmed=42 SoldOut=448 NotEnough=10 Invalid=0 remaining=0 sold=100  threads=5  0.596 ms
+run  57 seed  57: PASS  requests=500 confirmed=44 SoldOut=453 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=4  0.756 ms
+run  58 seed  58: PASS  requests=500 confirmed=34 SoldOut=466 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.662 ms
+run  59 seed  59: PASS  requests=500 confirmed=39 SoldOut=461 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=8  0.741 ms
+run  60 seed  60: PASS  requests=500 confirmed=45 SoldOut=455 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=7  0.670 ms
+run  61 seed  61: PASS  requests=500 confirmed=42 SoldOut=458 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.625 ms
+run  62 seed  62: PASS  requests=500 confirmed=42 SoldOut=453 NotEnough=5 Invalid=0 remaining=0 sold=100  threads=5  0.803 ms
+run  63 seed  63: PASS  requests=500 confirmed=38 SoldOut=450 NotEnough=12 Invalid=0 remaining=0 sold=100  threads=6  0.662 ms
+run  64 seed  64: PASS  requests=500 confirmed=44 SoldOut=456 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.732 ms
+run  65 seed  65: PASS  requests=500 confirmed=39 SoldOut=458 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=5  0.577 ms
+run  66 seed  66: PASS  requests=500 confirmed=36 SoldOut=464 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.681 ms
+run  67 seed  67: PASS  requests=500 confirmed=40 SoldOut=460 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.731 ms
+run  68 seed  68: PASS  requests=500 confirmed=41 SoldOut=459 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.740 ms
+run  69 seed  69: PASS  requests=500 confirmed=40 SoldOut=460 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.717 ms
+run  70 seed  70: PASS  requests=500 confirmed=42 SoldOut=455 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=5  0.668 ms
+run  71 seed  71: PASS  requests=500 confirmed=37 SoldOut=463 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.650 ms
+run  72 seed  72: PASS  requests=500 confirmed=46 SoldOut=454 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.705 ms
+run  73 seed  73: PASS  requests=500 confirmed=44 SoldOut=456 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=8  0.960 ms
+run  74 seed  74: PASS  requests=500 confirmed=43 SoldOut=457 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.702 ms
+run  75 seed  75: PASS  requests=500 confirmed=37 SoldOut=460 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=8  1.366 ms
+run  76 seed  76: PASS  requests=500 confirmed=42 SoldOut=458 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.658 ms
+run  77 seed  77: PASS  requests=500 confirmed=40 SoldOut=452 NotEnough=8 Invalid=0 remaining=0 sold=100  threads=8  0.676 ms
+run  78 seed  78: PASS  requests=500 confirmed=37 SoldOut=463 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=7  0.650 ms
+run  79 seed  79: PASS  requests=500 confirmed=38 SoldOut=460 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=7  0.684 ms
+run  80 seed  80: PASS  requests=500 confirmed=41 SoldOut=459 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.661 ms
+run  81 seed  81: PASS  requests=500 confirmed=44 SoldOut=456 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.656 ms
+run  82 seed  82: PASS  requests=500 confirmed=41 SoldOut=458 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=5  0.681 ms
+run  83 seed  83: PASS  requests=500 confirmed=38 SoldOut=460 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=4  0.722 ms
+run  84 seed  84: PASS  requests=500 confirmed=36 SoldOut=464 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=8  0.777 ms
+run  85 seed  85: PASS  requests=500 confirmed=37 SoldOut=463 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=7  0.585 ms
+run  86 seed  86: PASS  requests=500 confirmed=42 SoldOut=457 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=6  0.460 ms
+run  87 seed  87: PASS  requests=500 confirmed=44 SoldOut=456 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=7  0.586 ms
+run  88 seed  88: PASS  requests=500 confirmed=46 SoldOut=454 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=6  0.591 ms
+run  89 seed  89: PASS  requests=500 confirmed=43 SoldOut=451 NotEnough=6 Invalid=0 remaining=0 sold=100  threads=8  0.660 ms
+run  90 seed  90: PASS  requests=500 confirmed=38 SoldOut=460 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=5  0.622 ms
+run  91 seed  91: PASS  requests=500 confirmed=42 SoldOut=449 NotEnough=9 Invalid=0 remaining=0 sold=100  threads=6  0.569 ms
+run  92 seed  92: PASS  requests=500 confirmed=40 SoldOut=459 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=5  0.625 ms
+run  93 seed  93: PASS  requests=500 confirmed=40 SoldOut=460 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.637 ms
+run  94 seed  94: PASS  requests=500 confirmed=38 SoldOut=461 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=4  0.697 ms
+run  95 seed  95: PASS  requests=500 confirmed=38 SoldOut=458 NotEnough=4 Invalid=0 remaining=0 sold=100  threads=4  0.698 ms
+run  96 seed  96: PASS  requests=500 confirmed=43 SoldOut=447 NotEnough=10 Invalid=0 remaining=0 sold=100  threads=5  0.692 ms
+run  97 seed  97: PASS  requests=500 confirmed=42 SoldOut=458 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.638 ms
+run  98 seed  98: PASS  requests=500 confirmed=39 SoldOut=460 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=5  0.627 ms
+run  99 seed  99: PASS  requests=500 confirmed=40 SoldOut=460 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.634 ms
+run 100 seed 100: PASS  requests=500 confirmed=40 SoldOut=460 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.634 ms
+SUMMARY Normal: 100 / 100 runs passed every check
+  duration ms (all runs): min 0.460  median 0.741  max 3.897
+  duration ms run 1 (cold JVM): 3.897;  runs 2-100 median 0.740
+  remaining at end (value -> runs): {0=100}
+  NotEnoughSeats per run (count -> runs): {0=44, 1=9, 2=12, 3=11, 4=4, 5=4, 6=2, 7=1, 8=2, 9=5, 10=3, 11=1, 12=2}
+  distinct winner sets: 100 of 100 (observed, not asserted)
+  threads per run: min 1  max 8  (pool size 8)
+
+=== Boundary ===
+capacity 5, 100 runs, Dispatchers.Default + synchronized, requests from Random(runIndex)
+run   1 seed   1: PASS  requests=50 confirmed=4 SoldOut=46 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=4  0.104 ms
+run   2 seed   2: PASS  requests=50 confirmed=3 SoldOut=44 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=5  0.101 ms
+run   3 seed   3: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=5  0.092 ms
+run   4 seed   4: PASS  requests=50 confirmed=4 SoldOut=43 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=5  0.102 ms
+run   5 seed   5: PASS  requests=50 confirmed=4 SoldOut=44 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=5  0.108 ms
+run   6 seed   6: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=5  0.100 ms
+run   7 seed   7: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=5  0.098 ms
+run   8 seed   8: PASS  requests=50 confirmed=3 SoldOut=44 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=5  0.112 ms
+run   9 seed   9: PASS  requests=50 confirmed=3 SoldOut=44 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=5  0.092 ms
+run  10 seed  10: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=6  0.090 ms
+run  11 seed  11: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=5  0.092 ms
+run  12 seed  12: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.106 ms
+run  13 seed  13: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.125 ms
+run  14 seed  14: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.103 ms
+run  15 seed  15: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.094 ms
+run  16 seed  16: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=3  0.087 ms
+run  17 seed  17: PASS  requests=50 confirmed=3 SoldOut=42 NotEnough=5 Invalid=0 remaining=0 sold=5  threads=2  0.074 ms
+run  18 seed  18: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=2  0.078 ms
+run  19 seed  19: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.080 ms
+run  20 seed  20: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=2  0.092 ms
+run  21 seed  21: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=2  0.080 ms
+run  22 seed  22: PASS  requests=50 confirmed=3 SoldOut=41 NotEnough=6 Invalid=0 remaining=0 sold=5  threads=2  0.079 ms
+run  23 seed  23: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=2  0.067 ms
+run  24 seed  24: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.065 ms
+run  25 seed  25: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.117 ms
+run  26 seed  26: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=6  0.298 ms
+run  27 seed  27: PASS  requests=50 confirmed=4 SoldOut=44 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=2  0.146 ms
+run  28 seed  28: PASS  requests=50 confirmed=2 SoldOut=47 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.129 ms
+run  29 seed  29: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=8  0.181 ms
+run  30 seed  30: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=8  0.394 ms
+run  31 seed  31: PASS  requests=50 confirmed=3 SoldOut=41 NotEnough=6 Invalid=0 remaining=0 sold=5  threads=7  0.073 ms
+run  32 seed  32: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.039 ms
+run  33 seed  33: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=6  0.269 ms
+run  34 seed  34: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=2  0.056 ms
+run  35 seed  35: PASS  requests=50 confirmed=4 SoldOut=45 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=7  0.214 ms
+run  36 seed  36: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.159 ms
+run  37 seed  37: PASS  requests=50 confirmed=3 SoldOut=42 NotEnough=5 Invalid=0 remaining=0 sold=5  threads=4  0.054 ms
+run  38 seed  38: PASS  requests=50 confirmed=3 SoldOut=43 NotEnough=4 Invalid=0 remaining=0 sold=5  threads=4  0.067 ms
+run  39 seed  39: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.053 ms
+run  40 seed  40: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=5  0.068 ms
+run  41 seed  41: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=6  0.127 ms
+run  42 seed  42: PASS  requests=50 confirmed=3 SoldOut=44 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=7  0.372 ms
+run  43 seed  43: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.036 ms
+run  44 seed  44: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.064 ms
+run  45 seed  45: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=5  0.121 ms
+run  46 seed  46: PASS  requests=50 confirmed=5 SoldOut=40 NotEnough=5 Invalid=0 remaining=0 sold=5  threads=4  0.048 ms
+run  47 seed  47: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=5  0.094 ms
+run  48 seed  48: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=7  0.252 ms
+run  49 seed  49: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.069 ms
+run  50 seed  50: PASS  requests=50 confirmed=4 SoldOut=43 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=3  0.053 ms
+run  51 seed  51: PASS  requests=50 confirmed=4 SoldOut=44 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=1  0.035 ms
+run  52 seed  52: PASS  requests=50 confirmed=3 SoldOut=40 NotEnough=7 Invalid=0 remaining=0 sold=5  threads=1  0.029 ms
+run  53 seed  53: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=1  0.028 ms
+run  54 seed  54: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.083 ms
+run  55 seed  55: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=3  0.063 ms
+run  56 seed  56: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=3  0.051 ms
+run  57 seed  57: PASS  requests=50 confirmed=3 SoldOut=37 NotEnough=10 Invalid=0 remaining=0 sold=5  threads=3  0.070 ms
+run  58 seed  58: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.072 ms
+run  59 seed  59: PASS  requests=50 confirmed=3 SoldOut=44 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=4  0.052 ms
+run  60 seed  60: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.055 ms
+run  61 seed  61: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.065 ms
+run  62 seed  62: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=4  0.067 ms
+run  63 seed  63: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=7  0.314 ms
+run  64 seed  64: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=6  0.108 ms
+run  65 seed  65: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=2  0.063 ms
+run  66 seed  66: PASS  requests=50 confirmed=3 SoldOut=44 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=7  0.325 ms
+run  67 seed  67: PASS  requests=50 confirmed=5 SoldOut=44 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.051 ms
+run  68 seed  68: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=4  0.043 ms
+run  69 seed  69: PASS  requests=50 confirmed=4 SoldOut=43 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=3  0.046 ms
+run  70 seed  70: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.093 ms
+run  71 seed  71: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=8  0.270 ms
+run  72 seed  72: PASS  requests=50 confirmed=3 SoldOut=43 NotEnough=4 Invalid=0 remaining=0 sold=5  threads=3  0.077 ms
+run  73 seed  73: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.081 ms
+run  74 seed  74: PASS  requests=50 confirmed=3 SoldOut=41 NotEnough=6 Invalid=0 remaining=0 sold=5  threads=2  0.076 ms
+run  75 seed  75: PASS  requests=50 confirmed=4 SoldOut=40 NotEnough=6 Invalid=0 remaining=0 sold=5  threads=4  0.059 ms
+run  76 seed  76: PASS  requests=50 confirmed=3 SoldOut=44 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=3  0.047 ms
+run  77 seed  77: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.050 ms
+run  78 seed  78: PASS  requests=50 confirmed=4 SoldOut=43 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=5  0.045 ms
+run  79 seed  79: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=7  0.289 ms
+run  80 seed  80: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=6  0.145 ms
+run  81 seed  81: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=4  0.043 ms
+run  82 seed  82: PASS  requests=50 confirmed=3 SoldOut=37 NotEnough=10 Invalid=0 remaining=0 sold=5  threads=3  0.054 ms
+run  83 seed  83: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.037 ms
+run  84 seed  84: PASS  requests=50 confirmed=4 SoldOut=45 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.075 ms
+run  85 seed  85: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.119 ms
+run  86 seed  86: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.052 ms
+run  87 seed  87: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.066 ms
+run  88 seed  88: PASS  requests=50 confirmed=4 SoldOut=45 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.047 ms
+run  89 seed  89: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=4  0.055 ms
+run  90 seed  90: PASS  requests=50 confirmed=5 SoldOut=39 NotEnough=6 Invalid=0 remaining=0 sold=5  threads=4  0.107 ms
+run  91 seed  91: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=6  0.116 ms
+run  92 seed  92: PASS  requests=50 confirmed=4 SoldOut=46 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=5  0.063 ms
+run  93 seed  93: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=8  0.206 ms
+run  94 seed  94: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=8  0.238 ms
+run  95 seed  95: PASS  requests=50 confirmed=4 SoldOut=43 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=4  0.063 ms
+run  96 seed  96: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=5  0.102 ms
+run  97 seed  97: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=8  0.245 ms
+run  98 seed  98: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=2  0.046 ms
+run  99 seed  99: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=2  0.043 ms
+run 100 seed 100: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.060 ms
+SUMMARY Boundary: 100 / 100 runs passed every check
+  duration ms (all runs): min 0.028  median 0.079  max 0.394
+  duration ms run 1 (JVM already warm from earlier cases): 0.104;  runs 2-100 median 0.078
+  remaining at end (value -> runs): {0=100}
+  NotEnoughSeats per run (count -> runs): {0=42, 1=21, 2=12, 3=12, 4=2, 5=3, 6=5, 7=1, 10=2}
+  distinct winner sets: 78 of 100 (observed, not asserted)
+  threads per run: min 1  max 8  (pool size 8)
+
+=== Invalid ===
+capacity 100, 100 runs, Dispatchers.Default + synchronized, requests from Random(runIndex)
+run   1 seed   1: FAIL  requests=500 confirmed=37 SoldOut=413 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=8  0.664 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run   2 seed   2: FAIL  requests=500 confirmed=37 SoldOut=413 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=8  0.536 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run   3 seed   3: FAIL  requests=500 confirmed=38 SoldOut=408 NotEnough=4 Invalid=50 remaining=0 sold=100  threads=8  0.530 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run   4 seed   4: FAIL  requests=500 confirmed=38 SoldOut=412 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=8  0.529 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run   5 seed   5: FAIL  requests=500 confirmed=35 SoldOut=412 NotEnough=3 Invalid=50 remaining=0 sold=100  threads=8  0.512 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run   6 seed   6: FAIL  requests=500 confirmed=34 SoldOut=416 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=8  0.501 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run   7 seed   7: FAIL  requests=500 confirmed=36 SoldOut=412 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=6  0.373 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run   8 seed   8: FAIL  requests=500 confirmed=36 SoldOut=403 NotEnough=11 Invalid=50 remaining=0 sold=100  threads=4  0.369 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run   9 seed   9: FAIL  requests=500 confirmed=39 SoldOut=404 NotEnough=7 Invalid=50 remaining=0 sold=100  threads=8  0.416 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  10 seed  10: FAIL  requests=500 confirmed=33 SoldOut=416 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=8  0.427 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  11 seed  11: FAIL  requests=500 confirmed=36 SoldOut=408 NotEnough=6 Invalid=50 remaining=0 sold=100  threads=8  0.510 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  12 seed  12: FAIL  requests=500 confirmed=39 SoldOut=410 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=8  0.392 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  13 seed  13: FAIL  requests=500 confirmed=42 SoldOut=408 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=4  0.327 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  14 seed  14: FAIL  requests=500 confirmed=41 SoldOut=405 NotEnough=4 Invalid=50 remaining=0 sold=100  threads=4  0.330 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  15 seed  15: FAIL  requests=500 confirmed=37 SoldOut=413 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=4  0.331 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  16 seed  16: FAIL  requests=500 confirmed=39 SoldOut=406 NotEnough=5 Invalid=50 remaining=0 sold=100  threads=8  0.480 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  17 seed  17: FAIL  requests=500 confirmed=38 SoldOut=412 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=5  0.483 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  18 seed  18: FAIL  requests=500 confirmed=33 SoldOut=416 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=3  0.366 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  19 seed  19: FAIL  requests=500 confirmed=41 SoldOut=405 NotEnough=4 Invalid=50 remaining=0 sold=100  threads=8  0.455 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  20 seed  20: FAIL  requests=500 confirmed=36 SoldOut=411 NotEnough=3 Invalid=50 remaining=0 sold=100  threads=8  0.429 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  21 seed  21: FAIL  requests=500 confirmed=36 SoldOut=412 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=8  0.415 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  22 seed  22: FAIL  requests=500 confirmed=34 SoldOut=416 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=8  0.374 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  23 seed  23: FAIL  requests=500 confirmed=37 SoldOut=411 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=4  0.473 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  24 seed  24: FAIL  requests=500 confirmed=37 SoldOut=411 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=8  0.385 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  25 seed  25: FAIL  requests=500 confirmed=33 SoldOut=414 NotEnough=3 Invalid=50 remaining=0 sold=100  threads=8  0.414 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  26 seed  26: FAIL  requests=500 confirmed=39 SoldOut=409 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=8  0.451 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  27 seed  27: FAIL  requests=500 confirmed=32 SoldOut=415 NotEnough=3 Invalid=50 remaining=0 sold=100  threads=8  0.379 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  28 seed  28: FAIL  requests=500 confirmed=38 SoldOut=409 NotEnough=3 Invalid=50 remaining=0 sold=100  threads=4  0.409 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  29 seed  29: FAIL  requests=500 confirmed=34 SoldOut=414 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=8  0.397 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  30 seed  30: FAIL  requests=500 confirmed=36 SoldOut=414 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=7  0.455 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  31 seed  31: FAIL  requests=500 confirmed=41 SoldOut=409 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=4  0.474 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  32 seed  32: FAIL  requests=500 confirmed=39 SoldOut=411 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=6  0.391 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  33 seed  33: FAIL  requests=500 confirmed=38 SoldOut=409 NotEnough=3 Invalid=50 remaining=0 sold=100  threads=3  0.508 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  34 seed  34: FAIL  requests=500 confirmed=38 SoldOut=409 NotEnough=3 Invalid=50 remaining=0 sold=100  threads=4  0.494 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  35 seed  35: FAIL  requests=500 confirmed=42 SoldOut=408 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=4  0.501 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  36 seed  36: FAIL  requests=500 confirmed=34 SoldOut=415 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=8  0.391 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  37 seed  37: FAIL  requests=500 confirmed=39 SoldOut=410 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=8  0.414 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  38 seed  38: FAIL  requests=500 confirmed=35 SoldOut=407 NotEnough=8 Invalid=50 remaining=0 sold=100  threads=6  0.523 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  39 seed  39: FAIL  requests=500 confirmed=36 SoldOut=412 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=8  0.450 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  40 seed  40: FAIL  requests=500 confirmed=37 SoldOut=405 NotEnough=8 Invalid=50 remaining=0 sold=100  threads=8  0.425 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  41 seed  41: FAIL  requests=500 confirmed=42 SoldOut=406 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=8  0.471 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  42 seed  42: FAIL  requests=500 confirmed=37 SoldOut=413 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=7  0.394 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  43 seed  43: FAIL  requests=500 confirmed=37 SoldOut=413 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=4  0.460 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  44 seed  44: FAIL  requests=500 confirmed=31 SoldOut=419 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=8  0.459 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  45 seed  45: FAIL  requests=500 confirmed=31 SoldOut=419 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=4  0.501 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  46 seed  46: FAIL  requests=500 confirmed=40 SoldOut=398 NotEnough=12 Invalid=50 remaining=0 sold=100  threads=4  0.445 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  47 seed  47: FAIL  requests=500 confirmed=41 SoldOut=407 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=7  0.446 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  48 seed  48: FAIL  requests=500 confirmed=37 SoldOut=413 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=2  0.452 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  49 seed  49: FAIL  requests=500 confirmed=37 SoldOut=412 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=4  0.514 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  50 seed  50: FAIL  requests=500 confirmed=36 SoldOut=414 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=8  0.427 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  51 seed  51: FAIL  requests=500 confirmed=37 SoldOut=409 NotEnough=4 Invalid=50 remaining=0 sold=100  threads=8  0.454 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  52 seed  52: FAIL  requests=500 confirmed=38 SoldOut=411 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=8  0.327 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  53 seed  53: FAIL  requests=500 confirmed=36 SoldOut=414 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=7  0.357 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  54 seed  54: FAIL  requests=500 confirmed=36 SoldOut=414 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=4  0.311 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  55 seed  55: FAIL  requests=500 confirmed=36 SoldOut=413 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=4  0.301 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  56 seed  56: FAIL  requests=500 confirmed=34 SoldOut=416 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=6  0.238 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  57 seed  57: FAIL  requests=500 confirmed=40 SoldOut=409 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=6  0.255 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  58 seed  58: FAIL  requests=500 confirmed=42 SoldOut=407 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=7  0.330 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  59 seed  59: FAIL  requests=500 confirmed=33 SoldOut=411 NotEnough=6 Invalid=50 remaining=0 sold=100  threads=6  0.249 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  60 seed  60: FAIL  requests=500 confirmed=34 SoldOut=414 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=5  0.256 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  61 seed  61: FAIL  requests=500 confirmed=36 SoldOut=410 NotEnough=4 Invalid=50 remaining=0 sold=100  threads=3  0.307 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  62 seed  62: FAIL  requests=500 confirmed=36 SoldOut=414 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=5  0.283 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  63 seed  63: FAIL  requests=500 confirmed=38 SoldOut=410 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=5  0.240 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  64 seed  64: FAIL  requests=500 confirmed=38 SoldOut=411 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=3  0.312 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  65 seed  65: FAIL  requests=500 confirmed=34 SoldOut=399 NotEnough=17 Invalid=50 remaining=0 sold=100  threads=4  0.254 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  66 seed  66: FAIL  requests=500 confirmed=35 SoldOut=396 NotEnough=19 Invalid=50 remaining=0 sold=100  threads=6  0.300 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  67 seed  67: FAIL  requests=500 confirmed=35 SoldOut=415 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=5  0.346 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  68 seed  68: FAIL  requests=500 confirmed=37 SoldOut=404 NotEnough=9 Invalid=50 remaining=0 sold=100  threads=4  0.272 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  69 seed  69: FAIL  requests=500 confirmed=39 SoldOut=411 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=5  0.267 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  70 seed  70: FAIL  requests=500 confirmed=36 SoldOut=404 NotEnough=10 Invalid=50 remaining=0 sold=100  threads=4  0.385 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  71 seed  71: FAIL  requests=500 confirmed=36 SoldOut=410 NotEnough=4 Invalid=50 remaining=0 sold=100  threads=4  0.277 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  72 seed  72: FAIL  requests=500 confirmed=37 SoldOut=410 NotEnough=3 Invalid=50 remaining=0 sold=100  threads=5  0.269 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  73 seed  73: FAIL  requests=500 confirmed=38 SoldOut=410 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=4  0.285 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  74 seed  74: FAIL  requests=500 confirmed=34 SoldOut=412 NotEnough=4 Invalid=50 remaining=0 sold=100  threads=4  0.267 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  75 seed  75: FAIL  requests=500 confirmed=35 SoldOut=414 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=7  0.256 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  76 seed  76: FAIL  requests=500 confirmed=37 SoldOut=410 NotEnough=3 Invalid=50 remaining=0 sold=100  threads=4  0.302 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  77 seed  77: FAIL  requests=500 confirmed=35 SoldOut=414 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=3  0.285 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  78 seed  78: FAIL  requests=500 confirmed=31 SoldOut=413 NotEnough=6 Invalid=50 remaining=0 sold=100  threads=7  0.241 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  79 seed  79: FAIL  requests=500 confirmed=33 SoldOut=415 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=5  0.253 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  80 seed  80: FAIL  requests=500 confirmed=41 SoldOut=407 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=5  0.275 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  81 seed  81: FAIL  requests=500 confirmed=40 SoldOut=405 NotEnough=5 Invalid=50 remaining=0 sold=100  threads=6  0.316 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  82 seed  82: FAIL  requests=500 confirmed=38 SoldOut=410 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=4  0.263 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  83 seed  83: FAIL  requests=500 confirmed=33 SoldOut=410 NotEnough=7 Invalid=50 remaining=0 sold=100  threads=5  0.260 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  84 seed  84: FAIL  requests=500 confirmed=34 SoldOut=416 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=4  0.271 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  85 seed  85: FAIL  requests=500 confirmed=32 SoldOut=417 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=6  0.445 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  86 seed  86: FAIL  requests=500 confirmed=41 SoldOut=409 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=5  0.262 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  87 seed  87: FAIL  requests=500 confirmed=38 SoldOut=412 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=4  0.269 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  88 seed  88: FAIL  requests=500 confirmed=36 SoldOut=410 NotEnough=4 Invalid=50 remaining=0 sold=100  threads=3  0.317 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  89 seed  89: FAIL  requests=500 confirmed=37 SoldOut=409 NotEnough=4 Invalid=50 remaining=0 sold=100  threads=5  0.304 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  90 seed  90: FAIL  requests=500 confirmed=40 SoldOut=407 NotEnough=3 Invalid=50 remaining=0 sold=100  threads=5  0.237 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  91 seed  91: FAIL  requests=500 confirmed=39 SoldOut=411 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=6  0.283 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  92 seed  92: FAIL  requests=500 confirmed=39 SoldOut=409 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=4  0.295 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  93 seed  93: FAIL  requests=500 confirmed=36 SoldOut=414 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=4  0.267 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  94 seed  94: FAIL  requests=500 confirmed=36 SoldOut=414 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=4  0.279 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  95 seed  95: FAIL  requests=500 confirmed=39 SoldOut=401 NotEnough=10 Invalid=50 remaining=0 sold=100  threads=4  0.283 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  96 seed  96: FAIL  requests=500 confirmed=36 SoldOut=414 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=5  0.276 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  97 seed  97: FAIL  requests=500 confirmed=35 SoldOut=415 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=5  0.227 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  98 seed  98: FAIL  requests=500 confirmed=36 SoldOut=414 NotEnough=0 Invalid=50 remaining=0 sold=100  threads=7  0.337 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run  99 seed  99: FAIL  requests=500 confirmed=37 SoldOut=411 NotEnough=2 Invalid=50 remaining=0 sold=100  threads=4  0.279 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+run 100 seed 100: FAIL  requests=500 confirmed=34 SoldOut=415 NotEnough=1 Invalid=50 remaining=0 sold=100  threads=4  0.250 ms
+         FAIL InvalidQuantity: expected 100, actual 50
+         FAIL InvalidQuantity iff qty outside 1..4: expected true, actual false
+SUMMARY Invalid: 0 / 100 runs passed every check
+  duration ms (all runs): min 0.227  median 0.366  max 0.664
+  duration ms run 1 (JVM already warm from earlier cases): 0.664;  runs 2-100 median 0.357
+  remaining at end (value -> runs): {0=100}
+  NotEnoughSeats per run (count -> runs): {0=33, 1=15, 2=17, 3=10, 4=9, 5=2, 6=3, 7=2, 8=2, 9=1, 10=2, 11=1, 12=1, 17=1, 19=1}
+  distinct winner sets: 100 of 100 (observed, not asserted)
+  threads per run: min 2  max 8  (pool size 8)
+
+SUMMARY: 100 failing run(s)

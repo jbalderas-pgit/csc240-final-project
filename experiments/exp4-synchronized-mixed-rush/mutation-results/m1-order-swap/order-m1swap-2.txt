@@ -1,0 +1,464 @@
+=== Invalid ===
+capacity 100, 100 runs, Dispatchers.Default + synchronized, requests from Random(runIndex)
+run   1 seed   1: FAIL  requests=500 confirmed=41 SoldOut=359 NotEnough=0 Invalid=100 remaining=0 sold=108  threads=8  4.944 ms
+         FAIL sold + remaining: expected 100, actual 108
+run   2 seed   2: PASS  requests=500 confirmed=40 SoldOut=360 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=8  2.029 ms
+run   3 seed   3: FAIL  requests=500 confirmed=56 SoldOut=341 NotEnough=3 Invalid=100 remaining=0 sold=116  threads=8  1.545 ms
+         FAIL sold + remaining: expected 100, actual 116
+run   4 seed   4: FAIL  requests=500 confirmed=44 SoldOut=354 NotEnough=2 Invalid=100 remaining=-2 sold=102  threads=8  1.798 ms
+         FAIL remaining >= 0: expected true, actual false
+run   5 seed   5: PASS  requests=500 confirmed=38 SoldOut=361 NotEnough=1 Invalid=100 remaining=0 sold=100  threads=8  1.488 ms
+run   6 seed   6: FAIL  requests=500 confirmed=39 SoldOut=360 NotEnough=1 Invalid=100 remaining=0 sold=106  threads=8  2.601 ms
+         FAIL sold + remaining: expected 100, actual 106
+run   7 seed   7: FAIL  requests=500 confirmed=40 SoldOut=355 NotEnough=5 Invalid=100 remaining=0 sold=104  threads=8  1.380 ms
+         FAIL sold + remaining: expected 100, actual 104
+run   8 seed   8: PASS  requests=500 confirmed=44 SoldOut=356 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=8  1.526 ms
+run   9 seed   9: FAIL  requests=500 confirmed=46 SoldOut=352 NotEnough=2 Invalid=100 remaining=0 sold=118  threads=8  1.172 ms
+         FAIL sold + remaining: expected 100, actual 118
+run  10 seed  10: FAIL  requests=500 confirmed=42 SoldOut=356 NotEnough=2 Invalid=100 remaining=0 sold=102  threads=8  1.129 ms
+         FAIL sold + remaining: expected 100, actual 102
+run  11 seed  11: FAIL  requests=500 confirmed=41 SoldOut=355 NotEnough=4 Invalid=100 remaining=0 sold=103  threads=5  1.149 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  12 seed  12: FAIL  requests=500 confirmed=55 SoldOut=345 NotEnough=0 Invalid=100 remaining=0 sold=132  threads=5  0.936 ms
+         FAIL sold + remaining: expected 100, actual 132
+run  13 seed  13: FAIL  requests=500 confirmed=40 SoldOut=360 NotEnough=0 Invalid=100 remaining=0 sold=101  threads=4  1.186 ms
+         FAIL sold + remaining: expected 100, actual 101
+run  14 seed  14: FAIL  requests=500 confirmed=43 SoldOut=357 NotEnough=0 Invalid=100 remaining=0 sold=102  threads=8  0.952 ms
+         FAIL sold + remaining: expected 100, actual 102
+run  15 seed  15: PASS  requests=500 confirmed=42 SoldOut=358 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=8  1.218 ms
+run  16 seed  16: FAIL  requests=500 confirmed=44 SoldOut=355 NotEnough=1 Invalid=100 remaining=0 sold=124  threads=6  1.024 ms
+         FAIL sold + remaining: expected 100, actual 124
+run  17 seed  17: FAIL  requests=500 confirmed=41 SoldOut=354 NotEnough=5 Invalid=100 remaining=0 sold=106  threads=5  1.089 ms
+         FAIL sold + remaining: expected 100, actual 106
+run  18 seed  18: FAIL  requests=500 confirmed=42 SoldOut=358 NotEnough=0 Invalid=100 remaining=0 sold=106  threads=5  1.018 ms
+         FAIL sold + remaining: expected 100, actual 106
+run  19 seed  19: FAIL  requests=500 confirmed=40 SoldOut=355 NotEnough=5 Invalid=100 remaining=0 sold=109  threads=5  1.040 ms
+         FAIL sold + remaining: expected 100, actual 109
+run  20 seed  20: FAIL  requests=500 confirmed=40 SoldOut=358 NotEnough=2 Invalid=100 remaining=0 sold=105  threads=7  1.106 ms
+         FAIL sold + remaining: expected 100, actual 105
+run  21 seed  21: FAIL  requests=500 confirmed=45 SoldOut=353 NotEnough=2 Invalid=100 remaining=0 sold=110  threads=6  1.120 ms
+         FAIL sold + remaining: expected 100, actual 110
+run  22 seed  22: FAIL  requests=500 confirmed=42 SoldOut=358 NotEnough=0 Invalid=100 remaining=0 sold=111  threads=5  0.994 ms
+         FAIL sold + remaining: expected 100, actual 111
+run  23 seed  23: FAIL  requests=500 confirmed=41 SoldOut=359 NotEnough=0 Invalid=100 remaining=0 sold=107  threads=4  0.990 ms
+         FAIL sold + remaining: expected 100, actual 107
+run  24 seed  24: FAIL  requests=500 confirmed=43 SoldOut=342 NotEnough=15 Invalid=100 remaining=0 sold=119  threads=8  0.874 ms
+         FAIL sold + remaining: expected 100, actual 119
+run  25 seed  25: FAIL  requests=500 confirmed=49 SoldOut=351 NotEnough=0 Invalid=100 remaining=0 sold=118  threads=8  0.690 ms
+         FAIL sold + remaining: expected 100, actual 118
+run  26 seed  26: FAIL  requests=500 confirmed=61 SoldOut=339 NotEnough=0 Invalid=100 remaining=0 sold=135  threads=8  0.602 ms
+         FAIL sold + remaining: expected 100, actual 135
+run  27 seed  27: FAIL  requests=500 confirmed=41 SoldOut=353 NotEnough=6 Invalid=100 remaining=0 sold=103  threads=6  0.746 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  28 seed  28: FAIL  requests=500 confirmed=47 SoldOut=353 NotEnough=0 Invalid=100 remaining=0 sold=125  threads=6  0.580 ms
+         FAIL sold + remaining: expected 100, actual 125
+run  29 seed  29: FAIL  requests=500 confirmed=51 SoldOut=348 NotEnough=1 Invalid=100 remaining=0 sold=117  threads=5  0.714 ms
+         FAIL sold + remaining: expected 100, actual 117
+run  30 seed  30: FAIL  requests=500 confirmed=46 SoldOut=345 NotEnough=9 Invalid=100 remaining=0 sold=111  threads=5  0.719 ms
+         FAIL sold + remaining: expected 100, actual 111
+run  31 seed  31: PASS  requests=500 confirmed=42 SoldOut=355 NotEnough=3 Invalid=100 remaining=0 sold=100  threads=7  0.726 ms
+run  32 seed  32: PASS  requests=500 confirmed=43 SoldOut=357 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=4  0.757 ms
+run  33 seed  33: FAIL  requests=500 confirmed=48 SoldOut=349 NotEnough=3 Invalid=100 remaining=0 sold=106  threads=5  0.724 ms
+         FAIL sold + remaining: expected 100, actual 106
+run  34 seed  34: FAIL  requests=500 confirmed=42 SoldOut=358 NotEnough=0 Invalid=100 remaining=0 sold=106  threads=4  0.821 ms
+         FAIL sold + remaining: expected 100, actual 106
+run  35 seed  35: FAIL  requests=500 confirmed=42 SoldOut=358 NotEnough=0 Invalid=100 remaining=0 sold=112  threads=4  0.807 ms
+         FAIL sold + remaining: expected 100, actual 112
+run  36 seed  36: FAIL  requests=500 confirmed=48 SoldOut=338 NotEnough=14 Invalid=100 remaining=0 sold=127  threads=5  0.678 ms
+         FAIL sold + remaining: expected 100, actual 127
+run  37 seed  37: FAIL  requests=500 confirmed=46 SoldOut=351 NotEnough=3 Invalid=100 remaining=0 sold=108  threads=4  0.606 ms
+         FAIL sold + remaining: expected 100, actual 108
+run  38 seed  38: FAIL  requests=500 confirmed=38 SoldOut=360 NotEnough=2 Invalid=100 remaining=0 sold=106  threads=3  0.848 ms
+         FAIL sold + remaining: expected 100, actual 106
+run  39 seed  39: FAIL  requests=500 confirmed=43 SoldOut=356 NotEnough=1 Invalid=100 remaining=0 sold=112  threads=4  0.732 ms
+         FAIL sold + remaining: expected 100, actual 112
+run  40 seed  40: FAIL  requests=500 confirmed=48 SoldOut=352 NotEnough=0 Invalid=100 remaining=0 sold=121  threads=4  0.734 ms
+         FAIL sold + remaining: expected 100, actual 121
+run  41 seed  41: FAIL  requests=500 confirmed=46 SoldOut=354 NotEnough=0 Invalid=100 remaining=0 sold=107  threads=5  0.654 ms
+         FAIL sold + remaining: expected 100, actual 107
+run  42 seed  42: FAIL  requests=500 confirmed=46 SoldOut=354 NotEnough=0 Invalid=100 remaining=0 sold=108  threads=4  0.751 ms
+         FAIL sold + remaining: expected 100, actual 108
+run  43 seed  43: PASS  requests=500 confirmed=46 SoldOut=354 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=3  0.791 ms
+run  44 seed  44: FAIL  requests=500 confirmed=41 SoldOut=359 NotEnough=0 Invalid=100 remaining=0 sold=108  threads=8  1.183 ms
+         FAIL sold + remaining: expected 100, actual 108
+run  45 seed  45: PASS  requests=500 confirmed=39 SoldOut=360 NotEnough=1 Invalid=100 remaining=0 sold=100  threads=6  0.806 ms
+run  46 seed  46: FAIL  requests=500 confirmed=45 SoldOut=351 NotEnough=4 Invalid=100 remaining=0 sold=108  threads=5  0.678 ms
+         FAIL sold + remaining: expected 100, actual 108
+run  47 seed  47: FAIL  requests=500 confirmed=46 SoldOut=354 NotEnough=0 Invalid=100 remaining=0 sold=105  threads=4  0.683 ms
+         FAIL sold + remaining: expected 100, actual 105
+run  48 seed  48: PASS  requests=500 confirmed=42 SoldOut=358 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=4  0.854 ms
+run  49 seed  49: FAIL  requests=500 confirmed=48 SoldOut=352 NotEnough=0 Invalid=100 remaining=0 sold=117  threads=8  0.643 ms
+         FAIL sold + remaining: expected 100, actual 117
+run  50 seed  50: FAIL  requests=500 confirmed=42 SoldOut=357 NotEnough=1 Invalid=100 remaining=0 sold=103  threads=6  0.671 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  51 seed  51: PASS  requests=500 confirmed=39 SoldOut=360 NotEnough=1 Invalid=100 remaining=0 sold=100  threads=5  0.702 ms
+run  52 seed  52: PASS  requests=500 confirmed=37 SoldOut=363 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=4  0.753 ms
+run  53 seed  53: FAIL  requests=500 confirmed=45 SoldOut=354 NotEnough=1 Invalid=100 remaining=0 sold=104  threads=4  0.762 ms
+         FAIL sold + remaining: expected 100, actual 104
+run  54 seed  54: FAIL  requests=500 confirmed=49 SoldOut=347 NotEnough=4 Invalid=100 remaining=0 sold=116  threads=7  0.633 ms
+         FAIL sold + remaining: expected 100, actual 116
+run  55 seed  55: FAIL  requests=500 confirmed=42 SoldOut=356 NotEnough=2 Invalid=100 remaining=0 sold=103  threads=5  0.682 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  56 seed  56: FAIL  requests=500 confirmed=47 SoldOut=352 NotEnough=1 Invalid=100 remaining=0 sold=104  threads=4  0.714 ms
+         FAIL sold + remaining: expected 100, actual 104
+run  57 seed  57: PASS  requests=500 confirmed=37 SoldOut=363 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=5  0.678 ms
+run  58 seed  58: PASS  requests=500 confirmed=38 SoldOut=362 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=5  0.661 ms
+run  59 seed  59: PASS  requests=500 confirmed=42 SoldOut=358 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=8  1.402 ms
+run  60 seed  60: PASS  requests=500 confirmed=46 SoldOut=350 NotEnough=4 Invalid=100 remaining=0 sold=100  threads=5  0.661 ms
+run  61 seed  61: PASS  requests=500 confirmed=44 SoldOut=356 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=4  0.737 ms
+run  62 seed  62: PASS  requests=500 confirmed=43 SoldOut=354 NotEnough=3 Invalid=100 remaining=0 sold=100  threads=4  0.745 ms
+run  63 seed  63: FAIL  requests=500 confirmed=41 SoldOut=358 NotEnough=1 Invalid=100 remaining=0 sold=107  threads=4  0.764 ms
+         FAIL sold + remaining: expected 100, actual 107
+run  64 seed  64: PASS  requests=500 confirmed=41 SoldOut=357 NotEnough=2 Invalid=100 remaining=0 sold=100  threads=3  0.894 ms
+run  65 seed  65: PASS  requests=500 confirmed=38 SoldOut=343 NotEnough=19 Invalid=100 remaining=0 sold=100  threads=4  0.692 ms
+run  66 seed  66: FAIL  requests=500 confirmed=40 SoldOut=352 NotEnough=8 Invalid=100 remaining=0 sold=101  threads=5  0.678 ms
+         FAIL sold + remaining: expected 100, actual 101
+run  67 seed  67: FAIL  requests=500 confirmed=45 SoldOut=346 NotEnough=9 Invalid=100 remaining=0 sold=106  threads=4  0.742 ms
+         FAIL sold + remaining: expected 100, actual 106
+run  68 seed  68: FAIL  requests=500 confirmed=40 SoldOut=360 NotEnough=0 Invalid=100 remaining=0 sold=103  threads=5  0.725 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  69 seed  69: FAIL  requests=500 confirmed=41 SoldOut=359 NotEnough=0 Invalid=100 remaining=0 sold=104  threads=4  0.797 ms
+         FAIL sold + remaining: expected 100, actual 104
+run  70 seed  70: FAIL  requests=500 confirmed=40 SoldOut=359 NotEnough=1 Invalid=100 remaining=0 sold=101  threads=5  0.751 ms
+         FAIL sold + remaining: expected 100, actual 101
+run  71 seed  71: FAIL  requests=500 confirmed=39 SoldOut=360 NotEnough=1 Invalid=100 remaining=0 sold=103  threads=8  0.969 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  72 seed  72: FAIL  requests=500 confirmed=41 SoldOut=355 NotEnough=4 Invalid=100 remaining=0 sold=105  threads=6  0.631 ms
+         FAIL sold + remaining: expected 100, actual 105
+run  73 seed  73: FAIL  requests=500 confirmed=44 SoldOut=351 NotEnough=5 Invalid=100 remaining=0 sold=104  threads=5  0.654 ms
+         FAIL sold + remaining: expected 100, actual 104
+run  74 seed  74: FAIL  requests=500 confirmed=55 SoldOut=338 NotEnough=7 Invalid=100 remaining=0 sold=124  threads=8  0.445 ms
+         FAIL sold + remaining: expected 100, actual 124
+run  75 seed  75: FAIL  requests=500 confirmed=49 SoldOut=350 NotEnough=1 Invalid=100 remaining=0 sold=109  threads=8  0.659 ms
+         FAIL sold + remaining: expected 100, actual 109
+run  76 seed  76: PASS  requests=500 confirmed=43 SoldOut=356 NotEnough=1 Invalid=100 remaining=0 sold=100  threads=8  0.910 ms
+run  77 seed  77: PASS  requests=500 confirmed=38 SoldOut=359 NotEnough=3 Invalid=100 remaining=0 sold=100  threads=5  0.704 ms
+run  78 seed  78: FAIL  requests=500 confirmed=43 SoldOut=357 NotEnough=0 Invalid=100 remaining=0 sold=102  threads=5  0.701 ms
+         FAIL sold + remaining: expected 100, actual 102
+run  79 seed  79: FAIL  requests=500 confirmed=43 SoldOut=357 NotEnough=0 Invalid=100 remaining=0 sold=115  threads=6  0.569 ms
+         FAIL sold + remaining: expected 100, actual 115
+run  80 seed  80: PASS  requests=500 confirmed=44 SoldOut=356 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=5  0.700 ms
+run  81 seed  81: FAIL  requests=500 confirmed=41 SoldOut=357 NotEnough=2 Invalid=100 remaining=0 sold=104  threads=5  0.692 ms
+         FAIL sold + remaining: expected 100, actual 104
+run  82 seed  82: PASS  requests=500 confirmed=45 SoldOut=355 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=5  0.660 ms
+run  83 seed  83: PASS  requests=500 confirmed=40 SoldOut=359 NotEnough=1 Invalid=100 remaining=0 sold=100  threads=5  0.685 ms
+run  84 seed  84: PASS  requests=500 confirmed=41 SoldOut=358 NotEnough=1 Invalid=100 remaining=0 sold=100  threads=5  0.691 ms
+run  85 seed  85: FAIL  requests=500 confirmed=41 SoldOut=359 NotEnough=0 Invalid=100 remaining=0 sold=104  threads=5  0.677 ms
+         FAIL sold + remaining: expected 100, actual 104
+run  86 seed  86: FAIL  requests=500 confirmed=47 SoldOut=353 NotEnough=0 Invalid=100 remaining=0 sold=118  threads=6  0.585 ms
+         FAIL sold + remaining: expected 100, actual 118
+run  87 seed  87: FAIL  requests=500 confirmed=41 SoldOut=356 NotEnough=3 Invalid=100 remaining=0 sold=102  threads=5  0.599 ms
+         FAIL sold + remaining: expected 100, actual 102
+run  88 seed  88: PASS  requests=500 confirmed=43 SoldOut=352 NotEnough=5 Invalid=100 remaining=0 sold=100  threads=5  0.710 ms
+run  89 seed  89: FAIL  requests=500 confirmed=45 SoldOut=352 NotEnough=3 Invalid=100 remaining=0 sold=114  threads=5  0.576 ms
+         FAIL sold + remaining: expected 100, actual 114
+run  90 seed  90: PASS  requests=500 confirmed=42 SoldOut=358 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=5  0.680 ms
+run  91 seed  91: FAIL  requests=500 confirmed=43 SoldOut=357 NotEnough=0 Invalid=100 remaining=0 sold=101  threads=5  0.714 ms
+         FAIL sold + remaining: expected 100, actual 101
+run  92 seed  92: FAIL  requests=500 confirmed=44 SoldOut=356 NotEnough=0 Invalid=100 remaining=0 sold=101  threads=5  0.673 ms
+         FAIL sold + remaining: expected 100, actual 101
+run  93 seed  93: FAIL  requests=500 confirmed=44 SoldOut=355 NotEnough=1 Invalid=100 remaining=0 sold=102  threads=5  0.662 ms
+         FAIL sold + remaining: expected 100, actual 102
+run  94 seed  94: PASS  requests=500 confirmed=39 SoldOut=359 NotEnough=2 Invalid=100 remaining=0 sold=100  threads=4  0.755 ms
+run  95 seed  95: FAIL  requests=500 confirmed=45 SoldOut=352 NotEnough=3 Invalid=100 remaining=0 sold=102  threads=5  0.786 ms
+         FAIL sold + remaining: expected 100, actual 102
+run  96 seed  96: PASS  requests=500 confirmed=43 SoldOut=356 NotEnough=1 Invalid=100 remaining=0 sold=100  threads=5  0.761 ms
+run  97 seed  97: PASS  requests=500 confirmed=38 SoldOut=361 NotEnough=1 Invalid=100 remaining=0 sold=100  threads=5  0.711 ms
+run  98 seed  98: PASS  requests=500 confirmed=44 SoldOut=355 NotEnough=1 Invalid=100 remaining=0 sold=100  threads=5  0.679 ms
+run  99 seed  99: PASS  requests=500 confirmed=40 SoldOut=360 NotEnough=0 Invalid=100 remaining=0 sold=100  threads=7  0.353 ms
+run 100 seed 100: FAIL  requests=500 confirmed=44 SoldOut=356 NotEnough=0 Invalid=100 remaining=0 sold=109  threads=5  0.362 ms
+         FAIL sold + remaining: expected 100, actual 109
+SUMMARY Invalid: 32 / 100 runs passed every check
+  duration ms (all runs): min 0.353  median 0.734  max 4.944
+  duration ms run 1 (cold JVM): 4.944;  runs 2-100 median 0.732
+  remaining at end (value -> runs): {-2=1, 0=99}
+  NotEnoughSeats per run (count -> runs): {0=42, 1=21, 2=10, 3=9, 4=5, 5=5, 6=1, 7=1, 8=1, 9=2, 14=1, 15=1, 19=1}
+  distinct winner sets: 100 of 100 (observed, not asserted)
+  threads per run: min 3  max 8  (pool size 8)
+
+=== Boundary ===
+capacity 5, 100 runs, Dispatchers.Default + synchronized, requests from Random(runIndex)
+run   1 seed   1: PASS  requests=50 confirmed=4 SoldOut=46 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=5  0.173 ms
+run   2 seed   2: PASS  requests=50 confirmed=3 SoldOut=40 NotEnough=7 Invalid=0 remaining=0 sold=5  threads=5  0.104 ms
+run   3 seed   3: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=4  0.086 ms
+run   4 seed   4: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=4  0.063 ms
+run   5 seed   5: PASS  requests=50 confirmed=3 SoldOut=40 NotEnough=7 Invalid=0 remaining=0 sold=5  threads=4  0.067 ms
+run   6 seed   6: FAIL  requests=50 confirmed=5 SoldOut=43 NotEnough=2 Invalid=0 remaining=0 sold=8  threads=4  0.078 ms
+         FAIL sold + remaining: expected 5, actual 8
+run   7 seed   7: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=5  0.063 ms
+run   8 seed   8: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.064 ms
+run   9 seed   9: PASS  requests=50 confirmed=3 SoldOut=41 NotEnough=6 Invalid=0 remaining=0 sold=5  threads=4  0.059 ms
+run  10 seed  10: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.085 ms
+run  11 seed  11: FAIL  requests=50 confirmed=4 SoldOut=39 NotEnough=7 Invalid=0 remaining=0 sold=8  threads=4  0.053 ms
+         FAIL sold + remaining: expected 5, actual 8
+run  12 seed  12: FAIL  requests=50 confirmed=4 SoldOut=46 NotEnough=0 Invalid=0 remaining=0 sold=6  threads=4  0.074 ms
+         FAIL sold + remaining: expected 5, actual 6
+run  13 seed  13: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=4  0.065 ms
+run  14 seed  14: PASS  requests=50 confirmed=3 SoldOut=43 NotEnough=4 Invalid=0 remaining=0 sold=5  threads=8  0.174 ms
+run  15 seed  15: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=4  0.062 ms
+run  16 seed  16: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.069 ms
+run  17 seed  17: FAIL  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=8  threads=4  0.056 ms
+         FAIL sold + remaining: expected 5, actual 8
+run  18 seed  18: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=5  0.072 ms
+run  19 seed  19: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.071 ms
+run  20 seed  20: PASS  requests=50 confirmed=4 SoldOut=43 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=6  0.194 ms
+run  21 seed  21: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=4  0.073 ms
+run  22 seed  22: FAIL  requests=50 confirmed=4 SoldOut=39 NotEnough=7 Invalid=0 remaining=0 sold=7  threads=6  0.172 ms
+         FAIL sold + remaining: expected 5, actual 7
+run  23 seed  23: PASS  requests=50 confirmed=4 SoldOut=44 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=4  0.071 ms
+run  24 seed  24: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=3  0.041 ms
+run  25 seed  25: FAIL  requests=50 confirmed=6 SoldOut=41 NotEnough=3 Invalid=0 remaining=0 sold=10  threads=4  0.056 ms
+         FAIL sold + remaining: expected 5, actual 10
+run  26 seed  26: FAIL  requests=50 confirmed=6 SoldOut=43 NotEnough=1 Invalid=0 remaining=0 sold=7  threads=8  0.202 ms
+         FAIL sold + remaining: expected 5, actual 7
+run  27 seed  27: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.055 ms
+run  28 seed  28: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=6  0.226 ms
+run  29 seed  29: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=6  0.220 ms
+run  30 seed  30: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.045 ms
+run  31 seed  31: PASS  requests=50 confirmed=2 SoldOut=47 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.067 ms
+run  32 seed  32: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=7  0.168 ms
+run  33 seed  33: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=8  0.277 ms
+run  34 seed  34: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.050 ms
+run  35 seed  35: PASS  requests=50 confirmed=4 SoldOut=45 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.066 ms
+run  36 seed  36: FAIL  requests=50 confirmed=4 SoldOut=46 NotEnough=0 Invalid=0 remaining=0 sold=6  threads=7  0.143 ms
+         FAIL sold + remaining: expected 5, actual 6
+run  37 seed  37: PASS  requests=50 confirmed=4 SoldOut=39 NotEnough=7 Invalid=0 remaining=0 sold=5  threads=4  0.117 ms
+run  38 seed  38: PASS  requests=50 confirmed=4 SoldOut=46 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.053 ms
+run  39 seed  39: PASS  requests=50 confirmed=4 SoldOut=41 NotEnough=5 Invalid=0 remaining=0 sold=5  threads=6  0.109 ms
+run  40 seed  40: PASS  requests=50 confirmed=4 SoldOut=45 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=7  0.293 ms
+run  41 seed  41: FAIL  requests=50 confirmed=4 SoldOut=43 NotEnough=3 Invalid=0 remaining=0 sold=6  threads=3  0.039 ms
+         FAIL sold + remaining: expected 5, actual 6
+run  42 seed  42: PASS  requests=50 confirmed=3 SoldOut=44 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=6  0.289 ms
+run  43 seed  43: PASS  requests=50 confirmed=4 SoldOut=44 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=3  0.085 ms
+run  44 seed  44: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=2  0.066 ms
+run  45 seed  45: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=6  0.173 ms
+run  46 seed  46: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=3  0.038 ms
+run  47 seed  47: PASS  requests=50 confirmed=4 SoldOut=46 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=4  0.066 ms
+run  48 seed  48: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=4  0.056 ms
+run  49 seed  49: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=6  0.103 ms
+run  50 seed  50: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=5  0.179 ms
+run  51 seed  51: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=4  0.044 ms
+run  52 seed  52: PASS  requests=50 confirmed=3 SoldOut=40 NotEnough=7 Invalid=0 remaining=0 sold=5  threads=7  0.258 ms
+run  53 seed  53: PASS  requests=50 confirmed=4 SoldOut=44 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=4  0.070 ms
+run  54 seed  54: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=7  0.300 ms
+run  55 seed  55: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=5  0.121 ms
+run  56 seed  56: PASS  requests=50 confirmed=4 SoldOut=46 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=5  0.181 ms
+run  57 seed  57: PASS  requests=50 confirmed=4 SoldOut=45 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=5  0.317 ms
+run  58 seed  58: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=7  0.304 ms
+run  59 seed  59: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.066 ms
+run  60 seed  60: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=4  0.075 ms
+run  61 seed  61: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=8  0.277 ms
+run  62 seed  62: FAIL  requests=50 confirmed=4 SoldOut=46 NotEnough=0 Invalid=0 remaining=0 sold=6  threads=4  0.068 ms
+         FAIL sold + remaining: expected 5, actual 6
+run  63 seed  63: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=6  0.083 ms
+run  64 seed  64: FAIL  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=7  threads=3  0.049 ms
+         FAIL sold + remaining: expected 5, actual 7
+run  65 seed  65: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=8  0.309 ms
+run  66 seed  66: PASS  requests=50 confirmed=3 SoldOut=44 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=4  0.043 ms
+run  67 seed  67: PASS  requests=50 confirmed=5 SoldOut=44 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.094 ms
+run  68 seed  68: PASS  requests=50 confirmed=2 SoldOut=47 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=6  0.274 ms
+run  69 seed  69: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=2  0.082 ms
+run  70 seed  70: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=2  0.069 ms
+run  71 seed  71: PASS  requests=50 confirmed=2 SoldOut=47 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.062 ms
+run  72 seed  72: PASS  requests=50 confirmed=4 SoldOut=46 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=2  0.073 ms
+run  73 seed  73: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=2  0.066 ms
+run  74 seed  74: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=2  0.065 ms
+run  75 seed  75: PASS  requests=50 confirmed=2 SoldOut=47 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=2  0.072 ms
+run  76 seed  76: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=6  0.250 ms
+run  77 seed  77: PASS  requests=50 confirmed=4 SoldOut=42 NotEnough=4 Invalid=0 remaining=0 sold=5  threads=7  0.205 ms
+run  78 seed  78: PASS  requests=50 confirmed=4 SoldOut=44 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=8  0.316 ms
+run  79 seed  79: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=5  0.044 ms
+run  80 seed  80: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=4  0.043 ms
+run  81 seed  81: PASS  requests=50 confirmed=4 SoldOut=41 NotEnough=5 Invalid=0 remaining=0 sold=5  threads=6  0.265 ms
+run  82 seed  82: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=5  0.106 ms
+run  83 seed  83: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=3  0.071 ms
+run  84 seed  84: PASS  requests=50 confirmed=4 SoldOut=43 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=3  0.034 ms
+run  85 seed  85: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.055 ms
+run  86 seed  86: PASS  requests=50 confirmed=3 SoldOut=44 NotEnough=3 Invalid=0 remaining=0 sold=5  threads=4  0.862 ms
+run  87 seed  87: FAIL  requests=50 confirmed=4 SoldOut=45 NotEnough=1 Invalid=0 remaining=0 sold=7  threads=3  0.068 ms
+         FAIL sold + remaining: expected 5, actual 7
+run  88 seed  88: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.068 ms
+run  89 seed  89: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.063 ms
+run  90 seed  90: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=3  0.048 ms
+run  91 seed  91: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=6  0.125 ms
+run  92 seed  92: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=6  0.279 ms
+run  93 seed  93: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=4  0.078 ms
+run  94 seed  94: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.043 ms
+run  95 seed  95: PASS  requests=50 confirmed=3 SoldOut=47 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=3  0.061 ms
+run  96 seed  96: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=7  0.124 ms
+run  97 seed  97: PASS  requests=50 confirmed=2 SoldOut=48 NotEnough=0 Invalid=0 remaining=0 sold=5  threads=6  0.319 ms
+run  98 seed  98: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=5  0.118 ms
+run  99 seed  99: PASS  requests=50 confirmed=3 SoldOut=46 NotEnough=1 Invalid=0 remaining=0 sold=5  threads=3  0.045 ms
+run 100 seed 100: PASS  requests=50 confirmed=3 SoldOut=45 NotEnough=2 Invalid=0 remaining=0 sold=5  threads=3  0.033 ms
+SUMMARY Boundary: 88 / 100 runs passed every check
+  duration ms (all runs): min 0.033  median 0.073  max 0.862
+  duration ms run 1 (JVM already warm from earlier cases): 0.173;  runs 2-100 median 0.072
+  remaining at end (value -> runs): {0=100}
+  NotEnoughSeats per run (count -> runs): {0=42, 1=25, 2=15, 3=7, 4=2, 5=2, 6=1, 7=6}
+  distinct winner sets: 72 of 100 (observed, not asserted)
+  threads per run: min 2  max 8  (pool size 8)
+
+=== Normal ===
+capacity 100, 100 runs, Dispatchers.Default + synchronized, requests from Random(runIndex)
+run   1 seed   1: FAIL  requests=500 confirmed=38 SoldOut=461 NotEnough=1 Invalid=0 remaining=0 sold=101  threads=8  1.061 ms
+         FAIL sold + remaining: expected 100, actual 101
+run   2 seed   2: PASS  requests=500 confirmed=41 SoldOut=456 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=8  0.821 ms
+run   3 seed   3: PASS  requests=500 confirmed=38 SoldOut=460 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=6  0.548 ms
+run   4 seed   4: FAIL  requests=500 confirmed=46 SoldOut=454 NotEnough=0 Invalid=0 remaining=0 sold=106  threads=4  0.255 ms
+         FAIL sold + remaining: expected 100, actual 106
+run   5 seed   5: FAIL  requests=500 confirmed=39 SoldOut=461 NotEnough=0 Invalid=0 remaining=0 sold=105  threads=5  0.265 ms
+         FAIL sold + remaining: expected 100, actual 105
+run   6 seed   6: FAIL  requests=500 confirmed=48 SoldOut=439 NotEnough=13 Invalid=0 remaining=0 sold=112  threads=5  0.275 ms
+         FAIL sold + remaining: expected 100, actual 112
+run   7 seed   7: FAIL  requests=500 confirmed=41 SoldOut=459 NotEnough=0 Invalid=0 remaining=0 sold=103  threads=4  0.206 ms
+         FAIL sold + remaining: expected 100, actual 103
+run   8 seed   8: PASS  requests=500 confirmed=37 SoldOut=462 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=4  0.296 ms
+run   9 seed   9: FAIL  requests=500 confirmed=42 SoldOut=453 NotEnough=5 Invalid=0 remaining=0 sold=101  threads=5  0.369 ms
+         FAIL sold + remaining: expected 100, actual 101
+run  10 seed  10: FAIL  requests=500 confirmed=46 SoldOut=448 NotEnough=6 Invalid=0 remaining=0 sold=113  threads=6  0.276 ms
+         FAIL sold + remaining: expected 100, actual 113
+run  11 seed  11: PASS  requests=500 confirmed=41 SoldOut=458 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=8  0.605 ms
+run  12 seed  12: FAIL  requests=500 confirmed=40 SoldOut=451 NotEnough=9 Invalid=0 remaining=0 sold=110  threads=5  0.586 ms
+         FAIL sold + remaining: expected 100, actual 110
+run  13 seed  13: FAIL  requests=500 confirmed=44 SoldOut=454 NotEnough=2 Invalid=0 remaining=0 sold=105  threads=4  0.254 ms
+         FAIL sold + remaining: expected 100, actual 105
+run  14 seed  14: FAIL  requests=500 confirmed=41 SoldOut=454 NotEnough=5 Invalid=0 remaining=0 sold=103  threads=8  0.955 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  15 seed  15: PASS  requests=500 confirmed=37 SoldOut=461 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=8  0.926 ms
+run  16 seed  16: PASS  requests=500 confirmed=40 SoldOut=459 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=7  0.847 ms
+run  17 seed  17: FAIL  requests=500 confirmed=44 SoldOut=454 NotEnough=2 Invalid=0 remaining=0 sold=103  threads=8  1.685 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  18 seed  18: FAIL  requests=500 confirmed=42 SoldOut=457 NotEnough=1 Invalid=0 remaining=0 sold=112  threads=8  0.848 ms
+         FAIL sold + remaining: expected 100, actual 112
+run  19 seed  19: PASS  requests=500 confirmed=40 SoldOut=459 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=4  0.316 ms
+run  20 seed  20: FAIL  requests=500 confirmed=42 SoldOut=458 NotEnough=0 Invalid=0 remaining=0 sold=101  threads=4  0.245 ms
+         FAIL sold + remaining: expected 100, actual 101
+run  21 seed  21: FAIL  requests=500 confirmed=42 SoldOut=458 NotEnough=0 Invalid=0 remaining=0 sold=103  threads=5  0.383 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  22 seed  22: FAIL  requests=500 confirmed=44 SoldOut=450 NotEnough=6 Invalid=0 remaining=0 sold=101  threads=5  0.305 ms
+         FAIL sold + remaining: expected 100, actual 101
+run  23 seed  23: FAIL  requests=500 confirmed=46 SoldOut=451 NotEnough=3 Invalid=0 remaining=0 sold=106  threads=5  0.205 ms
+         FAIL sold + remaining: expected 100, actual 106
+run  24 seed  24: FAIL  requests=500 confirmed=50 SoldOut=450 NotEnough=0 Invalid=0 remaining=0 sold=103  threads=8  0.982 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  25 seed  25: FAIL  requests=500 confirmed=41 SoldOut=458 NotEnough=1 Invalid=0 remaining=0 sold=101  threads=4  0.376 ms
+         FAIL sold + remaining: expected 100, actual 101
+run  26 seed  26: PASS  requests=500 confirmed=42 SoldOut=454 NotEnough=4 Invalid=0 remaining=0 sold=100  threads=8  0.811 ms
+run  27 seed  27: FAIL  requests=500 confirmed=43 SoldOut=457 NotEnough=0 Invalid=0 remaining=0 sold=104  threads=8  0.751 ms
+         FAIL sold + remaining: expected 100, actual 104
+run  28 seed  28: FAIL  requests=500 confirmed=43 SoldOut=457 NotEnough=0 Invalid=0 remaining=0 sold=109  threads=8  0.387 ms
+         FAIL sold + remaining: expected 100, actual 109
+run  29 seed  29: FAIL  requests=500 confirmed=49 SoldOut=451 NotEnough=0 Invalid=0 remaining=0 sold=111  threads=8  1.614 ms
+         FAIL sold + remaining: expected 100, actual 111
+run  30 seed  30: FAIL  requests=500 confirmed=44 SoldOut=456 NotEnough=0 Invalid=0 remaining=0 sold=101  threads=8  1.629 ms
+         FAIL sold + remaining: expected 100, actual 101
+run  31 seed  31: FAIL  requests=500 confirmed=39 SoldOut=460 NotEnough=1 Invalid=0 remaining=0 sold=102  threads=8  0.932 ms
+         FAIL sold + remaining: expected 100, actual 102
+run  32 seed  32: PASS  requests=500 confirmed=42 SoldOut=458 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=3  0.271 ms
+run  33 seed  33: FAIL  requests=500 confirmed=43 SoldOut=456 NotEnough=1 Invalid=0 remaining=0 sold=103  threads=3  0.259 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  34 seed  34: PASS  requests=500 confirmed=39 SoldOut=461 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=8  0.488 ms
+run  35 seed  35: FAIL  requests=500 confirmed=39 SoldOut=459 NotEnough=2 Invalid=0 remaining=0 sold=103  threads=8  1.042 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  36 seed  36: FAIL  requests=500 confirmed=42 SoldOut=457 NotEnough=1 Invalid=0 remaining=0 sold=103  threads=8  0.764 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  37 seed  37: PASS  requests=500 confirmed=43 SoldOut=453 NotEnough=4 Invalid=0 remaining=0 sold=100  threads=4  0.267 ms
+run  38 seed  38: PASS  requests=500 confirmed=38 SoldOut=462 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.279 ms
+run  39 seed  39: PASS  requests=500 confirmed=42 SoldOut=458 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.274 ms
+run  40 seed  40: PASS  requests=500 confirmed=36 SoldOut=464 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.276 ms
+run  41 seed  41: FAIL  requests=500 confirmed=45 SoldOut=451 NotEnough=4 Invalid=0 remaining=0 sold=106  threads=4  0.259 ms
+         FAIL sold + remaining: expected 100, actual 106
+run  42 seed  42: FAIL  requests=500 confirmed=41 SoldOut=459 NotEnough=0 Invalid=0 remaining=0 sold=106  threads=5  0.297 ms
+         FAIL sold + remaining: expected 100, actual 106
+run  43 seed  43: FAIL  requests=500 confirmed=42 SoldOut=458 NotEnough=0 Invalid=0 remaining=0 sold=103  threads=7  0.397 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  44 seed  44: FAIL  requests=500 confirmed=47 SoldOut=450 NotEnough=3 Invalid=0 remaining=0 sold=113  threads=8  1.213 ms
+         FAIL sold + remaining: expected 100, actual 113
+run  45 seed  45: PASS  requests=500 confirmed=43 SoldOut=457 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=7  0.384 ms
+run  46 seed  46: FAIL  requests=500 confirmed=40 SoldOut=460 NotEnough=0 Invalid=0 remaining=0 sold=104  threads=4  0.216 ms
+         FAIL sold + remaining: expected 100, actual 104
+run  47 seed  47: PASS  requests=500 confirmed=41 SoldOut=458 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=4  0.281 ms
+run  48 seed  48: FAIL  requests=500 confirmed=42 SoldOut=457 NotEnough=1 Invalid=0 remaining=0 sold=102  threads=4  0.311 ms
+         FAIL sold + remaining: expected 100, actual 102
+run  49 seed  49: FAIL  requests=500 confirmed=59 SoldOut=441 NotEnough=0 Invalid=0 remaining=0 sold=123  threads=4  0.199 ms
+         FAIL sold + remaining: expected 100, actual 123
+run  50 seed  50: FAIL  requests=500 confirmed=48 SoldOut=452 NotEnough=0 Invalid=0 remaining=0 sold=105  threads=7  0.381 ms
+         FAIL sold + remaining: expected 100, actual 105
+run  51 seed  51: FAIL  requests=500 confirmed=43 SoldOut=455 NotEnough=2 Invalid=0 remaining=0 sold=106  threads=5  0.248 ms
+         FAIL sold + remaining: expected 100, actual 106
+run  52 seed  52: FAIL  requests=500 confirmed=46 SoldOut=454 NotEnough=0 Invalid=0 remaining=0 sold=125  threads=5  0.250 ms
+         FAIL sold + remaining: expected 100, actual 125
+run  53 seed  53: PASS  requests=500 confirmed=37 SoldOut=461 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=6  0.324 ms
+run  54 seed  54: FAIL  requests=500 confirmed=44 SoldOut=452 NotEnough=4 Invalid=0 remaining=0 sold=106  threads=7  0.302 ms
+         FAIL sold + remaining: expected 100, actual 106
+run  55 seed  55: FAIL  requests=500 confirmed=46 SoldOut=454 NotEnough=0 Invalid=0 remaining=0 sold=102  threads=6  0.251 ms
+         FAIL sold + remaining: expected 100, actual 102
+run  56 seed  56: FAIL  requests=500 confirmed=41 SoldOut=459 NotEnough=0 Invalid=0 remaining=0 sold=103  threads=5  0.255 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  57 seed  57: FAIL  requests=500 confirmed=47 SoldOut=452 NotEnough=1 Invalid=0 remaining=0 sold=112  threads=5  0.281 ms
+         FAIL sold + remaining: expected 100, actual 112
+run  58 seed  58: PASS  requests=500 confirmed=42 SoldOut=457 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=6  0.391 ms
+run  59 seed  59: FAIL  requests=500 confirmed=38 SoldOut=458 NotEnough=4 Invalid=0 remaining=0 sold=103  threads=6  0.358 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  60 seed  60: FAIL  requests=500 confirmed=49 SoldOut=449 NotEnough=2 Invalid=0 remaining=0 sold=103  threads=4  0.269 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  61 seed  61: FAIL  requests=500 confirmed=37 SoldOut=463 NotEnough=0 Invalid=0 remaining=0 sold=102  threads=6  0.268 ms
+         FAIL sold + remaining: expected 100, actual 102
+run  62 seed  62: FAIL  requests=500 confirmed=43 SoldOut=452 NotEnough=5 Invalid=0 remaining=0 sold=101  threads=7  0.360 ms
+         FAIL sold + remaining: expected 100, actual 101
+run  63 seed  63: PASS  requests=500 confirmed=36 SoldOut=463 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=7  0.401 ms
+run  64 seed  64: PASS  requests=500 confirmed=42 SoldOut=456 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=4  0.248 ms
+run  65 seed  65: FAIL  requests=500 confirmed=42 SoldOut=458 NotEnough=0 Invalid=0 remaining=0 sold=101  threads=7  0.373 ms
+         FAIL sold + remaining: expected 100, actual 101
+run  66 seed  66: PASS  requests=500 confirmed=40 SoldOut=460 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=7  0.357 ms
+run  67 seed  67: PASS  requests=500 confirmed=41 SoldOut=459 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=7  0.491 ms
+run  68 seed  68: PASS  requests=500 confirmed=39 SoldOut=452 NotEnough=9 Invalid=0 remaining=0 sold=100  threads=8  0.595 ms
+run  69 seed  69: FAIL  requests=500 confirmed=43 SoldOut=440 NotEnough=17 Invalid=0 remaining=0 sold=103  threads=4  0.219 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  70 seed  70: PASS  requests=500 confirmed=36 SoldOut=457 NotEnough=7 Invalid=0 remaining=0 sold=100  threads=7  0.395 ms
+run  71 seed  71: PASS  requests=500 confirmed=39 SoldOut=458 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=5  0.316 ms
+run  72 seed  72: PASS  requests=500 confirmed=38 SoldOut=462 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.249 ms
+run  73 seed  73: PASS  requests=500 confirmed=45 SoldOut=454 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=6  0.394 ms
+run  74 seed  74: PASS  requests=500 confirmed=38 SoldOut=460 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=6  0.337 ms
+run  75 seed  75: PASS  requests=500 confirmed=45 SoldOut=455 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.429 ms
+run  76 seed  76: PASS  requests=500 confirmed=44 SoldOut=445 NotEnough=11 Invalid=0 remaining=0 sold=100  threads=4  0.275 ms
+run  77 seed  77: PASS  requests=500 confirmed=42 SoldOut=458 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.261 ms
+run  78 seed  78: FAIL  requests=500 confirmed=38 SoldOut=462 NotEnough=0 Invalid=0 remaining=0 sold=103  threads=5  0.262 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  79 seed  79: PASS  requests=500 confirmed=39 SoldOut=449 NotEnough=12 Invalid=0 remaining=0 sold=100  threads=8  0.560 ms
+run  80 seed  80: FAIL  requests=500 confirmed=47 SoldOut=452 NotEnough=1 Invalid=0 remaining=0 sold=115  threads=4  0.271 ms
+         FAIL sold + remaining: expected 100, actual 115
+run  81 seed  81: PASS  requests=500 confirmed=38 SoldOut=462 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=5  0.356 ms
+run  82 seed  82: PASS  requests=500 confirmed=38 SoldOut=462 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=6  0.359 ms
+run  83 seed  83: FAIL  requests=500 confirmed=40 SoldOut=460 NotEnough=0 Invalid=0 remaining=0 sold=102  threads=8  0.455 ms
+         FAIL sold + remaining: expected 100, actual 102
+run  84 seed  84: PASS  requests=500 confirmed=41 SoldOut=457 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=5  0.239 ms
+run  85 seed  85: PASS  requests=500 confirmed=45 SoldOut=454 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=5  0.345 ms
+run  86 seed  86: PASS  requests=500 confirmed=38 SoldOut=462 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=8  0.747 ms
+run  87 seed  87: FAIL  requests=500 confirmed=40 SoldOut=460 NotEnough=0 Invalid=0 remaining=0 sold=101  threads=8  0.379 ms
+         FAIL sold + remaining: expected 100, actual 101
+run  88 seed  88: PASS  requests=500 confirmed=39 SoldOut=461 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.249 ms
+run  89 seed  89: PASS  requests=500 confirmed=34 SoldOut=465 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=5  0.308 ms
+run  90 seed  90: PASS  requests=500 confirmed=39 SoldOut=461 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.267 ms
+run  91 seed  91: PASS  requests=500 confirmed=41 SoldOut=459 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.293 ms
+run  92 seed  92: FAIL  requests=500 confirmed=40 SoldOut=460 NotEnough=0 Invalid=0 remaining=0 sold=103  threads=5  0.225 ms
+         FAIL sold + remaining: expected 100, actual 103
+run  93 seed  93: PASS  requests=500 confirmed=48 SoldOut=452 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.245 ms
+run  94 seed  94: PASS  requests=500 confirmed=43 SoldOut=453 NotEnough=4 Invalid=0 remaining=0 sold=100  threads=7  0.436 ms
+run  95 seed  95: PASS  requests=500 confirmed=44 SoldOut=453 NotEnough=3 Invalid=0 remaining=0 sold=100  threads=5  0.244 ms
+run  96 seed  96: PASS  requests=500 confirmed=36 SoldOut=464 NotEnough=0 Invalid=0 remaining=0 sold=100  threads=4  0.238 ms
+run  97 seed  97: PASS  requests=500 confirmed=42 SoldOut=456 NotEnough=2 Invalid=0 remaining=0 sold=100  threads=4  0.246 ms
+run  98 seed  98: PASS  requests=500 confirmed=37 SoldOut=462 NotEnough=1 Invalid=0 remaining=0 sold=100  threads=5  0.251 ms
+run  99 seed  99: FAIL  requests=500 confirmed=45 SoldOut=454 NotEnough=1 Invalid=0 remaining=0 sold=121  threads=6  0.235 ms
+         FAIL sold + remaining: expected 100, actual 121
+run 100 seed 100: FAIL  requests=500 confirmed=44 SoldOut=456 NotEnough=0 Invalid=0 remaining=0 sold=102  threads=5  0.241 ms
+         FAIL sold + remaining: expected 100, actual 102
+SUMMARY Normal: 47 / 100 runs passed every check
+  duration ms (all runs): min 0.199  median 0.316  max 1.685
+  duration ms run 1 (JVM already warm from earlier cases): 1.061;  runs 2-100 median 0.311
+  remaining at end (value -> runs): {0=100}
+  NotEnoughSeats per run (count -> runs): {0=44, 1=21, 2=12, 3=5, 4=6, 5=3, 6=2, 7=1, 9=2, 11=1, 12=1, 13=1, 17=1}
+  distinct winner sets: 96 of 100 (observed, not asserted)
+  threads per run: min 3  max 8  (pool size 8)
+
+SUMMARY: 133 failing run(s)
