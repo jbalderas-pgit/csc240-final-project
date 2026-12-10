@@ -46,9 +46,25 @@ Blank customer ID: out of scope (see `docs/decisions.md`).
 | Invalid: quantity above range (5) | Capacity 10; request ("I3", qty = 5) | `InvalidQuantity`, remaining = 10 |
 
 ### Results (due Tue Dec 8)
-- Code location and how to run: `experiments/exp1-sequential-rules/`
+- Code location and how to run: `experiments/exp1-sequential-rules/` (commands and full expected-vs-actual table in its `README.md`)
 - Actual results next to expected:
+
+All 20 automated checks passed (`20 passed, 0 failed`, exit code `0`):
+
+* Normal (A–G table, capacity 10): All 7 rows matched the scenario's expected outcomes, `seatsGranted` values, and `remaining` counts.
+* Boundary & near-miss (8 requests): Minimum/maximum valid quantities (`1` and `4`), exact sellout, Rule 8 near-miss recovery (`3` rejected at `2` remaining, then `2` confirmed), and valid request at `0` remaining (`SoldOut`) all matched.
+* Invalid (5 checks): Capacities `0` and `-5` threw `IllegalArgumentException` at construction; quantities `0`, `-1`, and `5` returned `InvalidQuantity` without changing `remaining`.
+
+Mutation & compiler checks (run on scratchpad copy):
+
+* Check-order swap (`SoldOut` / `NotEnoughSeats`): Failed exactly 2 checks (`E` and `B8`; `18 passed, 2 failed`, exit code `1`), both returning `NotEnoughSeats` instead of `SoldOut`. Confirms the test suite catches check-order regressions.
+* Exhaustive `when` (Criterion 3): Removing `SoldOut` from `describe()` failed compilation (`kotlinc` exit code `1`) with:
+`Main.kt:31:50: error: 'when' expression must be exhaustive. Add the 'is SoldOut' branch or an 'else' branch.`
+* Remaining gap: Moving `InvalidQuantity` after the seat checks has not been mutation-tested yet (Rows F and G would be expected to fail).
+
 - Errors, sources, surprises:
+
+Note for Exp 3: `private set` prevents external writes to `remaining`, but does not synchronize reads—verify in Exp 3 that `show.remaining` is only read after all coroutines complete (or under the same lock).
 
 ## DEBRIEF
 1. What actually happened?
